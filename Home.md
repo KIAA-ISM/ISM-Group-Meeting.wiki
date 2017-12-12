@@ -7,6 +7,7 @@ Discussion: Collaborations and Key points of ISM group meeting (~ 30 min)
 
 Yingjie: Cosmic sSFR evolution (~20 min)
 
+Jing: Overview of projects in JW's group: motivation and status (~20 min)
 
 
 ***
