@@ -2,6 +2,7 @@
 
 ***
 ## ISM group meeting (2017.12.13)
+* start from 10:00 a.m.
 
 Discussion: Collaborations and Key points of ISM group meeting (~ 30 min)
 
