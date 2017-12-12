@@ -4,6 +4,8 @@
 ## ISM group meeting (2017.12.13)
 * start from 10:00 a.m.
 
+* 1st seminar room, KIAA
+
 Discussion: Collaborations and Key points of ISM group meeting (~ 30 min)
 
 Yingjie: Cosmic sSFR evolution (~20 min)
