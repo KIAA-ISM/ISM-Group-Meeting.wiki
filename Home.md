@@ -12,5 +12,5 @@ Yingjie: Cosmic sSFR evolution (~20 min)
 
 Jing: Overview of projects in JW's group: motivation and status (~20 min)
 
-
+Jing: Recent progress (~10 min)
 ***
