@@ -7,6 +7,7 @@
 
 Shangguan: A brief introduction to [MHONGOOSE](https://mhongoose.astron.nl/) and [MIGHTEE](http://idia.ac.za/mightee/)
 
+Niankun: A brief introduction to [Apertif](https://www.astron.nl/astronomy-group/apertif/apertif)
 
 ***
 ## ISM group meeting (2017.12.13)
