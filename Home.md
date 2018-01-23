@@ -9,6 +9,8 @@ Shangguan: A brief introduction to [MHONGOOSE](https://mhongoose.astron.nl/) and
 
 Niankun: A brief introduction to [Apertif](https://www.astron.nl/astronomy-group/apertif/apertif)
 
+Chengpeng: A brief introduction to ASKAP HI surveys:[WALLABY](http://askap.org/wallaby) and [DINGO](http://askap.org/dingo)
+
 Jing Wang: Updates of [WALLABY](http://askap.org/wallaby)
 
 ***
