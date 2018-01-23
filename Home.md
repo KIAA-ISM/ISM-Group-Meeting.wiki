@@ -5,13 +5,13 @@
 
 * 1st seminar room, KIAA
 
-Shangguan: A brief introduction to [MHONGOOSE](https://mhongoose.astron.nl/) and [MIGHTEE](http://idia.ac.za/mightee/)
-
 Niankun: A brief introduction to [Apertif](https://www.astron.nl/astronomy-group/apertif/apertif)
 
 Chengpeng: A brief introduction to ASKAP HI surveys: [WALLABY](http://askap.org/wallaby) and [DINGO](http://askap.org/dingo)
 
 Jing Wang: Updates of [WALLABY](http://askap.org/wallaby)
+
+Shangguan: A brief introduction to [MHONGOOSE](https://mhongoose.astron.nl/) and [MIGHTEE](http://idia.ac.za/mightee/)
 
 ***
 ## ISM group meeting (2017.12.13)
