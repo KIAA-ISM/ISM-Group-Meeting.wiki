@@ -9,6 +9,8 @@ Shangguan: A brief introduction to [MHONGOOSE](https://mhongoose.astron.nl/) and
 
 Niankun: A brief introduction to [Apertif](https://www.astron.nl/astronomy-group/apertif/apertif)
 
+Jing Wang: Updates of [WALLABY](http://askap.org/wallaby), and highlights on data of the Fornax Cluster
+
 ***
 ## ISM group meeting (2017.12.13)
 * start from 10:00 a.m.
