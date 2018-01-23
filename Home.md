@@ -11,7 +11,7 @@ Chengpeng: A brief introduction to ASKAP HI surveys: [WALLABY](http://askap.org/
 
 Jing Wang: Updates of [WALLABY](http://askap.org/wallaby)
 
-Shangguan: A brief introduction to [MHONGOOSE](https://mhongoose.astron.nl/) and [MIGHTEE](http://idia.ac.za/mightee/)
+Shangguan: A brief introduction to the [MeerKAT](http://www.ska.ac.za/) projects: [MHONGOOSE](https://mhongoose.astron.nl/) and [MIGHTEE](http://idia.ac.za/mightee/)
 
 ***
 ## ISM group meeting (2017.12.13)
