@@ -7,7 +7,6 @@
 
 RW: Chinese SKA white paper section of cold gas in AGN hosts and AGN feedback part.
 
-JW (on behalf of Eric Peng & JW): The role of environment on galaxy evolution: A Detailed Multi-Wavelength Study of Groups and Clusters in the Low-Redshift Universe.
 
 
 ***
