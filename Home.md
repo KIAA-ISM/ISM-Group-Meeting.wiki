@@ -5,9 +5,11 @@
 
 * 1st seminar room, KIAA
 
+Luis : ngVLA
+
 RW: Chinese SKA white paper section of cold gas in AGN hosts and AGN feedback part.
 
-
+Yingjie & Jing W. : large H I project
 
 ***
 ## ISM group meeting (2018.1.24)
