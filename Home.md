@@ -5,8 +5,9 @@
 
 * 1st seminar room, KIAA
 
-* Niankun: H I interferometric projects
+* Niankun: H I interferometric projects (30 mins)
 
+* Free discussion for collaboration (~30 mins)
 ***
 ## ISM group meeting (2018.3.15)
 * start from 1:30 p.m.
