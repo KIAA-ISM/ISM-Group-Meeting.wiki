@@ -5,7 +5,7 @@
 
 * 1st seminar room, KIAA
 
-
+* Niankun: H I interferometric projects
 
 ***
 ## ISM group meeting (2018.3.15)
