@@ -5,9 +5,13 @@
 
 * 1st seminar room, KIAA
 
+* Shangguan: ALMA proposal
+
 * Niankun: A brief introduction of H I interferometric projects (30 mins)
+
 * Jianan: ALMA proposal: The physical conditions of the interstellar medium in the
 earliest quasar host galaxies
+
 * Free discussion for collaboration (~30 mins)
 ***
 ## ISM group meeting (2018.3.15)
