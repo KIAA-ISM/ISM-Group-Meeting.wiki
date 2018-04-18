@@ -5,7 +5,7 @@
 
 * 1st seminar room, KIAA
 
-* Niankun: H I interferometric projects (30 mins)
+* Niankun: A brief introduction of H I interferometric projects (30 mins)
 
 * Free discussion for collaboration (~30 mins)
 ***
