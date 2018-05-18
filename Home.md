@@ -1,7 +1,7 @@
 **Welcome to the ISM Group Meeting agenda!**
 ***
 ## ISM group meeting (2018.06.05)
-* start from 1:30 p.m.
+* start from 10:00 p.m.
 
 * 1st seminar room, KIAA
 
