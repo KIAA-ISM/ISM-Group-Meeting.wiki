@@ -5,6 +5,10 @@
 
 * 1st seminar room, KIAA
 
+* Toky: An introduction of tilted ring model
+
+* Mingyang: A brief review about measuring SFR 
+
 * Updates are welcome!
 
 ## ISM group meeting (2018.4.18)
