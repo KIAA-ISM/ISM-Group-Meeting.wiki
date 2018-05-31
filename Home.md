@@ -9,6 +9,8 @@
 
 * Mingyang: A brief review about measuring SFR 
 
+* Jiaxuan: SDSS IV MaNGA: Inside-out quenching galaxies with H$\alpha$ ring-like structures
+
 * Updates are welcome!
 
 ## ISM group meeting (2018.4.18)
