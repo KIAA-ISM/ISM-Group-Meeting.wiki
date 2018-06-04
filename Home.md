@@ -5,13 +5,13 @@
 
 * 1st seminar room, KIAA
 
-* Toky: An introduction of tilted ring model
+Toky: An introduction of tilted ring model
 
-* Mingyang: A brief review about measuring SFR 
+Mingyang: A brief review about measuring SFR 
 
-* Jiaxuan: SDSS IV MaNGA: Inside-out quenching galaxies with H$\alpha$ ring-like structures
+Jiaxuan: SDSS IV MaNGA: Inside-out quenching galaxies with H$\alpha$ ring-like structures
 
-* Chengpeng: Current SFR catalogues for SDSS local galaxies.
+Chengpeng: Current SFR catalogues for SDSS local galaxies.
 ***
 ## ISM group meeting (2018.4.18)
 * Shangguan: ALMA proposal
