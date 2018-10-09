@@ -5,6 +5,7 @@
 
 * 1st seminar room, KIAA
 
+Niankun: recent progress about rotation velocity and dynamical mass estimation
 
 ***
 ## ISM group meeting (2018.06.05)
