@@ -5,6 +5,8 @@
 
 * 1st seminar room, KIAA
 
+Chengpeng: JCMT and NOEMA proposals for HI-bearing ultra-diffuse galaxies.
+
 Niankun: recent progress about rotation velocity and dynamical mass estimation
 
 ***
