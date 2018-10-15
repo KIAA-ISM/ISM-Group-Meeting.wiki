@@ -10,6 +10,8 @@ Chengpeng: JCMT and NOEMA proposals for HI-bearing ultra-diffuse galaxies.
 Niankun: recent progress about rotation velocity and dynamical mass estimation
 
 Lulu : Spatial Variations of the Mid-infrared Spectra of Nearby Galaxies
+
+Yang: Current work status about cold gas content and SFR of massive galaxies in SDSS Stripe 82   
 ***
 ## ISM group meeting (2018.06.05)
 * start from 10:00 a.m.
