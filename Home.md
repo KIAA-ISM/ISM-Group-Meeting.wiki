@@ -7,11 +7,11 @@ We will have a new form of ISM&galaxy group meeting starting from **14 Oct 2019*
 * Faculties will be the chairs in the beginning. At a appropriate time, we will assign the position to postdocs or senior students.
 * We has started an astro-wiki page (http://kiaa.pku.edu.cn/astrowiki/) from July 2019, in the form of normal wikipedia but only for astrophysics knowledge. Lulu Zhang and Dong Yang are the captains at the moment. We plan to grow the contents in the astro-wiki by putting summaries from the group meeting discussions. The discussion leading team should be responsible for writing the summary. 
 * We have decided the topics of this year to be:
-1. Gas mass estimates 
+1. Gas mass estimates : YangLi
 
 2. Frontiers of galaxy surveys 
 
-3. Feedbacks on gas content
+3. Feedbacks on gas content : YangLi
 
 4. Dynamics and kinematics of gas of different phases (Niankun)
 
