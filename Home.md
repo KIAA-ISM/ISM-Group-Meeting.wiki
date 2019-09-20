@@ -15,7 +15,7 @@ We will have a new form of ISM&galaxy group meeting starting from **14 Oct 2019*
 
 4. Dynamics and kinematics of gas of different phases (Niankun)
 
-5. Cosmic evolution of the gas content
+5. Cosmic evolution of the gas content    Ruancun Li
 
 We encourage you to sign up for a topic by putting your names after the items above. If no one volunteer we will nominate. 
 
