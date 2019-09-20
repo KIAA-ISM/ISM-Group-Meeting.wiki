@@ -9,7 +9,7 @@ We will have a new form of ISM&galaxy group meeting starting from **14 Oct 2019*
 * We have decided the topics of this year to be:
 1. Gas mass estimates : YangLi
 
-2. Frontiers of galaxy surveys 
+2. Frontiers of galaxy surveys (David)
 
 3. Feedbacks on gas content : YangLi
 
