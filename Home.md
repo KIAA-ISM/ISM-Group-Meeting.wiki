@@ -22,6 +22,7 @@ We encourage you to sign up for a topic by putting your names after the items ab
 Best regards,
 Ran, Yingjie & Jing
 
+***
 
 ## ISM group meeting (2018.12.12)
 * start from 1:30 p.m.
