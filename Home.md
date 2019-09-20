@@ -13,7 +13,7 @@ We will have a new form of ISM&galaxy group meeting starting from **14 Oct 2019*
 
 3. Feedbacks on gas content
 
-4. Dynamics and kinematics of gas of different phases 
+4. Dynamics and kinematics of gas of different phases (Niankun)
 
 5. Cosmic evolution of the gas content
 
