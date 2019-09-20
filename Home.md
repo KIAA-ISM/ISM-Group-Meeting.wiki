@@ -1,5 +1,28 @@
 **Welcome to the ISM Group Meeting agenda!**
-***
+
+We will have a new form of ISM&galaxy group meeting starting from **14 Oct 2019**. It has the following new features and requirement
+* It will happen every two weeks from 1:30-3:00 pm Monday in the first meeting room of KIAA. 
+* It focuses on a topic each time, and the discussion is led by a **leading team** of postdocs and students, in total ~5 people. Each team is best to have at least one postdoc, and the team members need coordinate in advance to properly link their contents. The team should present in total **at most** 10 min/person *5 persons=50 min, to allow time for discussions. 
+* The other attenders should be prepared for discussion by reading papers or books. Otherwise please do not come. The chair will/can nominate attendees to speak. Don't let yourself look bad. 
+* Faculties will be the chairs in the beginning. At a appropriate time, we will assign the position to postdocs or senior students.
+* We has started an astro-wiki page (http://kiaa.pku.edu.cn/astrowiki/) from July 2019, in the form of normal wikipedia but only for astrophysics knowledge. Lulu Zhang and Dong Yang are the captains at the moment. We plan to grow the contents in the astro-wiki by putting summaries from the group meeting discussions. The discussion leading team should be responsible for writing the summary. 
+* We have decided the topics of this year to be:
+1. Gas mass estimates 
+
+2. Frontiers of galaxy surveys 
+
+3. Feedbacks on gas content
+
+4. Dynamics and kinematics of gas of different phases 
+
+5. Cosmic evolution of the gas content
+
+We encourage you to sign up for a topic by putting your names after the items above. If no one volunteer we will nominate. 
+
+Best regards,
+Ran, Yingjie & Jing
+
+
 ## ISM group meeting (2018.12.12)
 * start from 1:30 p.m.
 
