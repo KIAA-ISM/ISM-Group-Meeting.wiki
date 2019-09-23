@@ -11,7 +11,7 @@ We will have a new form of ISM&galaxy group meeting starting from **14 Oct 2019*
 
 2. Frontiers of galaxy surveys (David)
 
-3. Feedbacks on gas content : YangLi, Yun Zheng
+3. Feedbacks on gas content : YangLi, Yun Zheng, Shravan Shetty
 
 4. Dynamics and kinematics of gas of different phases (Niankun, Yun Zheng)
 
