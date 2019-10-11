@@ -9,9 +9,9 @@ We will have a new form of ISM&galaxy group meeting starting from **14 Oct 2019*
 * We have decided the topics of this year to be:
 1. Gas mass estimates : YangLi, Chengpeng, Shun Wang, Mingyang, Hassen
 
-2. Frontiers of galaxy surveys: David, Dewang Xu, Dong Yang, Jing Dou,
+2. Frontiers of galaxy surveys: David, Dewang Xu, Dong Yang, Jing Dou, Yang Li
 
-3. Feedbacks on gas content : YangLi, Yun Zheng, Shravan Shetty, Lulu Zhang, Yanxia
+3. Feedbacks on gas content : Yun Zheng, Shravan Shetty, Lulu Zhang, Yanxia
 
 4. Dynamics and kinematics of gas of different phases: Niankun, Yun Zheng, Toky, Min Du
 
