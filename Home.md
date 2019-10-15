@@ -1,12 +1,13 @@
+***
+**Welcome to the ISM Group Meeting agenda!**
+
+
 ## ISM group meeting (2019.10.15)
 The gas budget of galaxies (ISM & CGM) -- Shun Wang
 
 Molecular gas estimates -- Mingyang Zhuang
 
-
 ***
-**Welcome to the ISM Group Meeting agenda!**
-
 We will have a new form of ISM&galaxy group meeting starting from **14 Oct 2019**. It has the following new features and requirement
 * It will happen every two weeks from 1:30-3:00 pm Monday in the first meeting room of KIAA. 
 * It focuses on a topic each time, and the discussion is led by a **leading team** of postdocs and students, in total ~5 people. Each team is best to have at least one postdoc, and the team members need coordinate in advance to properly link their contents. The team should present in total **at most** 10 min/person *5 persons=50 min, to allow time for discussions. 
