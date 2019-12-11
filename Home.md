@@ -2,7 +2,9 @@
 **Welcome to the ISM Group Meeting agenda!**
 ## ISM group meeting (2019.12.16)
 Title: Large gas surveys from high redshift to the local universe
+
 -- Jing Dou
+
 Abstract: Star formation in the galaxy is mainly regulated by the availability of gas and how efficient the gas can be converted into stars. In general, there are three tracers of the cold gas content, including using CO rotational transition lines, dust masses from dust spectral energy distribution (SED), and the cold dust continuum at the Rayleigh-Jeans (RJ) tail of dust SED. I will briefly introduce two large CO surveys xCOLDGASS and PHIBSS. I will then introduce the recent A3COSMOS project, which uses sophisticated methods to mine the ALMA public archive data in the COSMOS deep field to measure the cold molecular gas content in galaxies out to redshift 6. I will also present the key scaling relations in star formation and gas content, such as the cosmic evolution of the molecular gas fraction and gas depletion timescale derived from these surveys.
 
 ***
@@ -10,11 +12,17 @@ Abstract: Star formation in the galaxy is mainly regulated by the availability o
 
 ## ISM group meeting (2019.12.9)
 LSST science themes and data products  
+
 -- Yang Li
+
 Abstract: The LSST is a new kind of telescope. Currently under construction in Chile, it is being built to rapidly survey the night-time sky. The LSST will move quickly between images, yet its large mirror and large field of view—almost 10 square degrees of sky—work together to deliver more light from faint astronomical objects than any optical telescope in the world. In the talk, I will introduce a brief description of surveys using LSST and the comparison with other deep optical surveys and their importance and benefits in exploring substructures around galaxies, to study diffuse galactic light and the ISM. The importance of the detection low surface brightness galaxies in deep optical image and how can help to understand the evolutionary properties of dwarf and LSB galaxy. 
 
+**
+
 The Hyper Suprime-Cam SSP Survey 
+
 -- Dewang Xu
+
 Abstract: Hyper Suprime-Cam Subaru Strategic Program is a 300-night imaging survey of the sky with Hyper Suprime-Cam, a 1.77 deg^2 imaging camera mounted on the Prime Focus of the 8.2m Subaru telescope. In my talk, I will introduce the basic parameters of this survey and compare it with other similar surveys briefly. Then I will talk about the two data releases and their specific survey fields detected and depth. Furthermore, I will introduce how to download the public data (including Huang song’s pipeline.). I will also talk about the science goals very briefly, including galaxies at high redshifts, galaxies at low-intermediate redshifts, supermassive blackholes and AGNs, galaxy clusters and so on. I will show some studies about ‘the galaxies at low-intermediate redshifts’ more specifically.
 
 ***
