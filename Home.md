@@ -34,7 +34,7 @@ Speaker: Zhang Lulu (30 Dec)
 
 Abstract: To obtain a comprehensive understanding of cosmological galaxy formation and evolution which is one of the main task of contemporary astrophysics, astrophysical processes such as gas cooling, accretion, galaxy mergers, and feedback should be considered in detail. Among such topics, the feedback, both AGN feedback and stellar feedback, is one of the hottest topics. For our ISM group meeting, our sub-group will focus on stellar feedback including the simulation and observation. For my part, I will try to give a review of stellar-driven galactic winds - one important mechanism of stellar feedback. My presentation will include 1) their nature, the trigger conditions and influence radii; 2) their frequency, the duty circle and 3) their importance, the impact of them on their host galaxies in terms of galaxies from the Milky Way to distant galaxies, through observational evidences of both the direct measurements and indirect measurements.
 
-
+***
 
 ## ISM group meeting (2019.12.16)
 Title: Large gas surveys from high redshift to the local universe
