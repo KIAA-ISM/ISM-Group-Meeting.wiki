@@ -1,11 +1,63 @@
 
 **Welcome to the ISM Group Meeting agenda!**
+
+## ISM group meeting
+Topic III: feedbacks in galaxies
+
+Title: Understanding the effect of stars on galaxies
+
+Speaker: Shravan Shetty (time TBD)
+
+Abstract: The current cosmological paradigm has successfully reproduced the observed cosmic structure in the observable Universe. However any comparison of observed galaxies with those predicted by cosmological simulations demonstrates a significant gap in our understanding of galaxy formation and evolution. One strong candidate to bridge this gap are the complex baryonic physics that drive the interactions of baryonic matter in the galaxies. One significant subfield in this are the strong feedback processes expected due to the formation, evolution and eventual death of stars within their host galaxies. These processes are collectively known as Stellar Feedback. These processes are expected to play significant roles in a large range of physical scales, from the phase of the surrounding Interstellar Medium to the mass function of galaxies in the local Universe. Hence understanding these processes and their effect can provide vital clues on the evolutionary history of galaxies. In this talk I will present the various processes that are covered by the umbrella term of Stellar Feedback. Owing to the importance of understanding their effect on a large range of physical ranges, I will present the techniques used to simulate these processes at these different scales and their limitations.
+
+ 
+
+Title: Confront simulations with observations for stellar feedback
+
+Speaker: Yanxia Xie (23 Dec)
+
+Abstract: The stellar feedback is a vital process to regulate galaxy evolution. Massive star formation will deposit energy, momentum, and mass into the interstellar medium, by producing the ionizing radiation, radiation pressure, launching winds and generating supernova explosion. In my talk, I will present the predictions from simulations that are dedicated to studying stellar feedback. Particularly, I will discuss on how stellar feedback affect the gas fraction and density distributions in galaxies; gas kinematics (circular velocity and turbulent velocity); the star formation efficiency in molecular clouds and that of the entire galaxy; and how these properties evolve across cosmic time.
+
+ 
+
+Title: Observation of stellar feedback in HII regions
+
+Speaker Zheng Yun (23 Dec)
+
+Abstract: Stellar feedback begins in individual star clusters but shapes entire galaxies. Observational constraints on the nature of this gas remain poor on all scales, leading to major uncertainties in galaxy evolution models. I will focus on measuring feedback using multi-wavelength (optical, infrared, radio, and X-ray) observations at the scale of HII regions (∼10–100 pc), and briefly explain how can they trace the different types of feedbacks like photoionization; radiation; winds and so on.
+
+ 
+
+Title: Observational evidences of stellar feedback on gas content
+
+Speaker: Zhang Lulu (30 Dec)
+
+Abstract: To obtain a comprehensive understanding of cosmological galaxy formation and evolution which is one of the main task of contemporary astrophysics, astrophysical processes such as gas cooling, accretion, galaxy mergers, and feedback should be considered in detail. Among such topics, the feedback, both AGN feedback and stellar feedback, is one of the hottest topics. For our ISM group meeting, our sub-group will focus on stellar feedback including the simulation and observation. For my part, I will try to give a review of stellar-driven galactic winds - one important mechanism of stellar feedback. My presentation will include 1) their nature, the trigger conditions and influence radii; 2) their frequency, the duty circle and 3) their importance, the impact of them on their host galaxies in terms of galaxies from the Milky Way to distant galaxies, through observational evidences of both the direct measurements and indirect measurements.
+
+
+
 ## ISM group meeting (2019.12.16)
 Title: Large gas surveys from high redshift to the local universe
 
 -- Jing Dou
 
 Abstract: Star formation in the galaxy is mainly regulated by the availability of gas and how efficient the gas can be converted into stars. In general, there are three tracers of the cold gas content, including using CO rotational transition lines, dust masses from dust spectral energy distribution (SED), and the cold dust continuum at the Rayleigh-Jeans (RJ) tail of dust SED. I will briefly introduce two large CO surveys xCOLDGASS and PHIBSS. I will then introduce the recent A3COSMOS project, which uses sophisticated methods to mine the ALMA public archive data in the COSMOS deep field to measure the cold molecular gas content in galaxies out to redshift 6. I will also present the key scaling relations in star formation and gas content, such as the cosmic evolution of the molecular gas fraction and gas depletion timescale derived from these surveys.
+
+
+Title: HI surveys
+
+-- Dong Yang
+
+Abstract: The HI data is obtained using two different types of telescopes, one is single-dish telescope, with lower spatial resolution but higher sensitivity. The other method is through interferometry arrays, with higher spatial resolution but lower sensitivity.  The new HI survey ,using the new generation radio telescopes, will give much better HI data for revery large array search. There are some frontier HI surveys coming or have comed:for single dish survey, the xGASS, CRAFTS, for the interferometry, the CHILES, the 21-SPONGE and LADUMA et al. The HI data, combined with other band data, will help figure out the formation and evolution of galaxies. There are many relations between the galaxies and its HI. Here we list some relations and see what we can do using the new HI data to be coming: 
+
+ The HI scale relation
+There exists HI mass-size relation, and the Tully-Fisher Relation.(Diskmass survey)
+ The rotation curve
+The HI data can trace much larger radii rotation velocity. For example, LITTLE-THINGS(2012) survey.
+ HI morphology and Interaction with its environment
+The HI data shows tidal stripping and raw pressure stripping.(CHILES)
+ Combined with CO data
+The HI data can also be combined with CO data.(xGASS survey) 
 
 ***
 
