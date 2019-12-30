@@ -14,7 +14,7 @@ Author: Niankun Yu
 
 Abstract: Atomic Hydrogen is important for galaxy formation and evolution, and its distribution in low density interstellar medium could be detected via H I 21 cm. Global H I profiles of nearby galaxies could provide central velocity, total flux, line width and asymmetry parameters, which refers to distance, cold gas content, rotation velocity and spatial gas distribution. As Mdyn ≈ R(V/sini)2, dynamical mass is easily obtained once galaxy radius is known. In this talk, I will summarize how people measure and correct line with to derive rotation velocity as well as dynamical mass, and then show examples of the astro-physical applications — Mdyn/M_*.
 
-20200106
+Date: 20200106
 
 Title: The Tully-Fisher Relationship
 
