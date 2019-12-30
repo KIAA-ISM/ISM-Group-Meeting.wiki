@@ -2,6 +2,37 @@
 **Welcome to the ISM Group Meeting agenda!**
 
 ## ISM group meeting
+Group 4: Dynamics and kinematics of gas of different phases.
+The big picture is: V_rot and M_dyn (Niankun); TFR (Juan); ram pressure stripping in simulation and observation (Min, Bumhyun); H I velocity dispersion (Yun); galactic inflow and outflow (Tomonari).
+
+Date:20191230
+Title: Rotation Velocity and Dynamical Mass of Galaxies from Global H I Profiles and Their Astro-physical Applications
+Author: Niankun Yu
+Abstract: Atomic Hydrogen is important for galaxy formation and evolution, and its distribution in low density interstellar medium could be detected via H I 21 cm. Global H I profiles of nearby galaxies could provide central velocity, total flux, line width and asymmetry parameters, which refers to distance, cold gas content, rotation velocity and spatial gas distribution. As Mdyn ≈ R(V/sini)2, dynamical mass is easily obtained once galaxy radius is known. In this talk, I will summarize how people measure and correct line with to derive rotation velocity as well as dynamical mass, and then show examples of the astro-physical applications — Mdyn/M_*.
+
+20200106
+Title: The Tully-Fisher Relationship
+Author: Juan Molina.
+More than 100 years have passed since the first measurement of the kinematic on galaxies. Vesto M. Slipher discovered the rotation of galaxies by detecting the tilt of an absorption spectral line while observing M105, a spectral line behavior recognized as `a similar phenomenon when observing planets'. Regardless of the observational limitations, most of the early work on galactic dynamics was focused in the study of rotation from observations targeting the ionized hydrogen (H II) regions and later using the neutral hydrogen (H I) 21-cm line. This early rotation-based work culminated with two main discoveries; (1) the correlation between the luminosities and rotational velocities and; (2) the flatness of the rotation curves at larger radii in local galaxies. The well-known Tully-Fisher Relationship and the basic evidence of dark matter haloes, respectively. In this talk, I will review the Baryonic Tully-Fisher Relation (BTFR), which is a generalization of the original Tully & Fisher (1977) relation to include gas mass as well as stellar luminosity. I will discuss which are the best observables to study this relationship in the low-redshift Universe and the limitations found to characterize this relationship from galaxy population observations at higher redshifts. Finally, I will review the challenge that the existence of the BTFR implies to the $\Lambda$CDM framework and I will discuss possible explanations beyond the standard model such as alternative theories of gravity.
+
+Next semester
+Title: Chemodynamics of Low-mass Galaxies Under Ram Pressure
+Author: Min Du
+Abstract: Low-mass galaxies should be strongly affected by the environment and the interactions with more massive galaxies. Ram pressure are commonly expected to be a force that strips gas efficiently, especially in low-mass galaxies. Metal-rich gas produced in starbursts was expected to be blowed out from the center of the dwarf galaxy potential by SN feedback, where they can be more easily stripped. However, recent numerical simulations found that the host galaxy’s halo pressure can confine metal-rich outflows rather than strip them, thus enrich the low-mass galaxies efficiently. I will overview the recent development of hydrodynamical works. The modern Smooth Particle Hydrodynamical (SPH) code is able to solve the problem rising from the "blob test". The wind tunnel technique is also applied to explore the galactic chemodynamics in a large parameter space. Moreover, many jellyfish galaxies are identified in advanced cosmological simulations, e.g., the IllustrisTNG. Thus, we can understand better about how ram pressure involves in the evolution of galaxies, especially low-mass ones.
+
+Title: Gas kinematics in ram pressure stripping galaxies
+ Author: Bumhyun Lee
+Abstract: Ram pressure stripping (RPS) is an external process in the dense environment (e.g., galaxy clusters), which can effectively remove the interstellar medium of galaxies. In addition, RPS can change star formation activity and hence galaxy evolution. Recent high-resolution H I and CO imaging studies found that strong ram pressure significantly affects gas morphology and distribution in galaxies. Gas kinematics is also expected to be disturbed by ram pressure. In my talk, I will present recent observational results of gas kinematics in RPS galaxies, with H I and CO data. I will also discuss how strong ram pressure can affects gas kinematics in RPS galaxies.
+
+Title: HI velocity dispersion
+Author: Yun Zheng
+Abstract: The shapes of the profiles of neutral atomic hydrogen (H I) contain information about the kinematical properties and phase structure of the interstellar medium (ISM) of galaxies. The two reasons that broaden the observed line widths are thermal broadening and turbulence.  I would like to summary what kind of physics we can learn from HI velocity dispersion both in observation and simulation. In observation, I would like to discuss what is driving the HI velocity dispersion(SNe?); what is the different performances of HI velocity dispersion in spirals and dwarfs; turbulent analyze and so on. In observation, we cannot really separate the thermal contribution and turbulence contribution, so I would like to search how it works in simulation.
+
+Title: Galactic scale inflows and outflows
+Author: Tomonari Michiyama
+Galactic scale non-circular gas motions such as inflows and outflows are key “fueling” and “feedback” processes to understand galaxy (and blackhole) evolution. I will review how these phenomena have been kinematically identified and investigated by the various phase of gas (atomic, molecular, ionized, hot gas ….etc) and observational techniques (multi-wavelength: spectrometer, IFU, interferometer). Finally, I will explain details for the detections of molecular gas inflows/outflows by sub-mm interferometers such as ALMA including my own previous and on-going projects.
+
+***
 Topic III: feedbacks in galaxies
 
 Title: Understanding the effect of stars on galaxies
