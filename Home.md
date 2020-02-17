@@ -1,20 +1,43 @@
 
 **Welcome to the ISM Group Meeting agenda!**
+
+*** ISM discussion Episode 2 to be signed for:
+
+1. Information from ionized gas
+Team:
+2. Gas excitation mechanisms
+Team:
+3. Gas-phase metalicity
+Team:
+4. Gas in simulations
+Team:
+
+
+***
 Topic 5: Cosmic evolution of the gas content
 
 1. Title: Metals enrichment in the gas around galaxies 
-Author: Zou Siwei
+
+Author: Zou Siwei (2 March 2020)
+
 Abstract: Gas in and around a galaxy plays an important role to fuel star formation and regulates galaxy evolution. Different metal species in the gas phase are used to trace gas with different physical and ionization states. Low-ions such as C I can effectively trace cold (T ~ 10-100K) and molecular gas. MgII traces metal-enriched, low ionization gas over a large range of HI column densities. High-ions such as O VI traces gas with nH = 10^(-4) cm^(-3) and around T = 10^5 K, CIV probes 10-2 ≤ nH ≤ 10-4 cm^(-3) gas with temperatures around 10^4.8 K. I will review the cosmic evolution of different metal species and the spatial structure and dynamical history of the gas giving rise to these metals. I will also introduce the galaxy properties associated with these metal tracers.
 
 2 . Title:Evolution of the cool gas in the circumgalactic medium of the massive halos
-Author: Li Qiong
+
+Author: Li Qiong (2 March 2020)
+
 Abstract: The current galaxy formation theories suggest that a significant amount of gas accretes onto galaxies from the intergalactic medium in a cool T ∼ 10^4 K phase, and such cool gas should be detectable in diffuse Lyα emission. Recently, deep narrow-band observations have revealed the Lyα nebulae around the luminous z ~ 2-3 QSOs. With sizes ∼ 500kpc, they represent the first direct imaging of gas extending into the IGM. Interestingly, all of these giant Lyα nebulae are associated with an overdensity of QSOs and LAEs. The physical processes of generating these giant Lyα nebulae are poorly understood. They could arise from several mechanisms, including photo-ionization, outflow of galactic superwinds, and cooling radiation from cold-mode accretion. Further Lyα nebulae provide us an unique opportunity to study the intergalactic/circumgalactic gas and the connections between IGM and galaxy through emission.
 
-3. Title: Basic understanding of IGM in different cosmic time Author: Liu YuanQi
+3. Title: Basic understanding of IGM in different cosmic time
+
+Author: Liu YuanQi (9 March 2020)
+
 Abstract: Intergalactic medium (IGM) resides in the void among galaxies. Many of the physical processes at play in the IGM are simplified versions of those encountered in the interstellar medium (ISM). In this lecture, we may introduce the understanding of IGM in present day, intermediate redshift (2-5) and high redshift (>5) mainly based on observations. At earlier cosmic times, the intergalactic reservoir was even larger as fewer massive halos had coalesced from it. Once the first galaxies emerged, these were affected by the associated radiative backgrounds. Then the cosmic hydrogen becomes highly ionezed, we may see a wealthy of absorption lines. At lower redshift, the observations can be influenced by cosmological expansion and more processes.
 
 4. Title: Galaxy-scale AGN Feedback
-Author: Ruancun Li
+
+Author: Ruancun Li (9 March 2020)
+
 Abstract: The energy and momentum released by accretion on to the central black hole are thought to couple to the surrounding medium through some form of AGN feedback. This feedback can release material and energy into the ISM of host galaxy in the form of relativistic jets, fast winds, and radiation, and is believed to have a strong impact on the host galaxies’ evolution. I will overview the recent theoretical and observational development of galaxy-scale feedback, including radiation effects on dynamical evolution of galaxies, recent hydrodynamical simulation of galaxy evolution, and observational evidence of AGN get and outflow.
 
 ***
@@ -44,25 +67,25 @@ Next semester
 
 Title: Chemodynamics of Low-mass Galaxies Under Ram Pressure
 
-Author: Min Du
+Author: Min Du (17 Feb 2020)
 
 Abstract: Low-mass galaxies should be strongly affected by the environment and the interactions with more massive galaxies. Ram pressure are commonly expected to be a force that strips gas efficiently, especially in low-mass galaxies. Metal-rich gas produced in starbursts was expected to be blowed out from the center of the dwarf galaxy potential by SN feedback, where they can be more easily stripped. However, recent numerical simulations found that the host galaxy’s halo pressure can confine metal-rich outflows rather than strip them, thus enrich the low-mass galaxies efficiently. I will overview the recent development of hydrodynamical works. The modern Smooth Particle Hydrodynamical (SPH) code is able to solve the problem rising from the "blob test". The wind tunnel technique is also applied to explore the galactic chemodynamics in a large parameter space. Moreover, many jellyfish galaxies are identified in advanced cosmological simulations, e.g., the IllustrisTNG. Thus, we can understand better about how ram pressure involves in the evolution of galaxies, especially low-mass ones.
 
 Title: Gas kinematics in ram pressure stripping galaxies
 
-Author: Bumhyun Lee
+Author: Bumhyun Lee (17 Feb 2020)
 
 Abstract: Ram pressure stripping (RPS) is an external process in the dense environment (e.g., galaxy clusters), which can effectively remove the interstellar medium of galaxies. In addition, RPS can change star formation activity and hence galaxy evolution. Recent high-resolution H I and CO imaging studies found that strong ram pressure significantly affects gas morphology and distribution in galaxies. Gas kinematics is also expected to be disturbed by ram pressure. In my talk, I will present recent observational results of gas kinematics in RPS galaxies, with H I and CO data. I will also discuss how strong ram pressure can affects gas kinematics in RPS galaxies.
 
 Title: HI velocity dispersion
 
-Author: Yun Zheng
+Author: Yun Zheng (24 Feb 2020)
 
 Abstract: The shapes of the profiles of neutral atomic hydrogen (H I) contain information about the kinematical properties and phase structure of the interstellar medium (ISM) of galaxies. The two reasons that broaden the observed line widths are thermal broadening and turbulence.  I would like to summary what kind of physics we can learn from HI velocity dispersion both in observation and simulation. In observation, I would like to discuss what is driving the HI velocity dispersion(SNe?); what is the different performances of HI velocity dispersion in spirals and dwarfs; turbulent analyze and so on. In observation, we cannot really separate the thermal contribution and turbulence contribution, so I would like to search how it works in simulation.
 
 Title: Galactic scale inflows and outflows
 
-Author: Tomonari Michiyama
+Author: Tomonari Michiyama (canceled, resume time TBD)
 
 Galactic scale non-circular gas motions such as inflows and outflows are key “fueling” and “feedback” processes to understand galaxy (and blackhole) evolution. I will review how these phenomena have been kinematically identified and investigated by the various phase of gas (atomic, molecular, ionized, hot gas ….etc) and observational techniques (multi-wavelength: spectrometer, IFU, interferometer). Finally, I will explain details for the detections of molecular gas inflows/outflows by sub-mm interferometers such as ALMA including my own previous and on-going projects.
 
