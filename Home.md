@@ -2,7 +2,7 @@
 **Welcome to the ISM Group Meeting agenda!**
 
 *** 
-### ISM discussion Episode 2:
+### ISM discussion Series 2:
 
 **1. Information from ionized gas**
 
