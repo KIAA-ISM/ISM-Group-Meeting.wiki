@@ -3,40 +3,47 @@
 
 *** ISM discussion Episode 2 to be signed for:
 
-1. Information from ionized gas
+**1. Information from ionized gas**
+
 Team:
-2. Gas excitation mechanisms
+
+**2. Gas excitation mechanisms**
+
 Team:
-3. Gas-phase metalicity
+
+**3. Gas-phase metalicity**
+
 Team:
-4. Gas in simulations
+
+**4. Gas in simulations**
+
 Team:
 
 
 ***
 Topic 5: Cosmic evolution of the gas content
 
-1. Title: Metals enrichment in the gas around galaxies 
+**1. Title: Metals enrichment in the gas around galaxies **
 
-Author: Zou Siwei (2 March 2020)
+**Author: Zou Siwei (2 March 2020)**
 
 Abstract: Gas in and around a galaxy plays an important role to fuel star formation and regulates galaxy evolution. Different metal species in the gas phase are used to trace gas with different physical and ionization states. Low-ions such as C I can effectively trace cold (T ~ 10-100K) and molecular gas. MgII traces metal-enriched, low ionization gas over a large range of HI column densities. High-ions such as O VI traces gas with nH = 10^(-4) cm^(-3) and around T = 10^5 K, CIV probes 10-2 ≤ nH ≤ 10-4 cm^(-3) gas with temperatures around 10^4.8 K. I will review the cosmic evolution of different metal species and the spatial structure and dynamical history of the gas giving rise to these metals. I will also introduce the galaxy properties associated with these metal tracers.
 
-2 . Title:Evolution of the cool gas in the circumgalactic medium of the massive halos
+**2 . Title:Evolution of the cool gas in the circumgalactic medium of the massive halos**
 
-Author: Li Qiong (2 March 2020)
+**Author: Li Qiong (2 March 2020)**
 
 Abstract: The current galaxy formation theories suggest that a significant amount of gas accretes onto galaxies from the intergalactic medium in a cool T ∼ 10^4 K phase, and such cool gas should be detectable in diffuse Lyα emission. Recently, deep narrow-band observations have revealed the Lyα nebulae around the luminous z ~ 2-3 QSOs. With sizes ∼ 500kpc, they represent the first direct imaging of gas extending into the IGM. Interestingly, all of these giant Lyα nebulae are associated with an overdensity of QSOs and LAEs. The physical processes of generating these giant Lyα nebulae are poorly understood. They could arise from several mechanisms, including photo-ionization, outflow of galactic superwinds, and cooling radiation from cold-mode accretion. Further Lyα nebulae provide us an unique opportunity to study the intergalactic/circumgalactic gas and the connections between IGM and galaxy through emission.
 
-3. Title: Basic understanding of IGM in different cosmic time
+**3. Title: Basic understanding of IGM in different cosmic time**
 
-Author: Liu YuanQi (9 March 2020)
+**Author: Liu YuanQi (9 March 2020)**
 
 Abstract: Intergalactic medium (IGM) resides in the void among galaxies. Many of the physical processes at play in the IGM are simplified versions of those encountered in the interstellar medium (ISM). In this lecture, we may introduce the understanding of IGM in present day, intermediate redshift (2-5) and high redshift (>5) mainly based on observations. At earlier cosmic times, the intergalactic reservoir was even larger as fewer massive halos had coalesced from it. Once the first galaxies emerged, these were affected by the associated radiative backgrounds. Then the cosmic hydrogen becomes highly ionezed, we may see a wealthy of absorption lines. At lower redshift, the observations can be influenced by cosmological expansion and more processes.
 
-4. Title: Galaxy-scale AGN Feedback
+**4. Title: Galaxy-scale AGN Feedback**
 
-Author: Ruancun Li (9 March 2020)
+**Author: Ruancun Li (9 March 2020)**
 
 Abstract: The energy and momentum released by accretion on to the central black hole are thought to couple to the surrounding medium through some form of AGN feedback. This feedback can release material and energy into the ISM of host galaxy in the form of relativistic jets, fast winds, and radiation, and is believed to have a strong impact on the host galaxies’ evolution. I will overview the recent theoretical and observational development of galaxy-scale feedback, including radiation effects on dynamical evolution of galaxies, recent hydrodynamical simulation of galaxy evolution, and observational evidence of AGN get and outflow.
 
