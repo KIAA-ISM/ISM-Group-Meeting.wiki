@@ -1,4 +1,4 @@
-
+# ISM group meeting
 **Welcome to the ISM Group Meeting agenda!**
 
 *** 
@@ -50,8 +50,7 @@ Abstract: The energy and momentum released by accretion on to the central black 
 
 ***
 
-## ISM group meeting
-Topic 4: Dynamics and kinematics of gas of different phases.
+### Topic 4: Dynamics and kinematics of gas of different phases.
 
 The big picture is: V_rot and M_dyn (Niankun); TFR (Juan); ram pressure stripping in simulation and observation (Min, Bumhyun); H I velocity dispersion (Yun); galactic inflow and outflow (Tomonari).
 
