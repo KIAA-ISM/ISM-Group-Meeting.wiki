@@ -1,7 +1,8 @@
 
 **Welcome to the ISM Group Meeting agenda!**
 
-*** ISM discussion Episode 2 to be signed for:
+*** 
+### ISM discussion Episode 2:
 
 **1. Information from ionized gas**
 
@@ -21,7 +22,7 @@ Team:
 
 
 ***
-Topic 5: Cosmic evolution of the gas content
+### Topic 5: Cosmic evolution of the gas content
 
 **1. Title: Metals enrichment in the gas around galaxies **
 
