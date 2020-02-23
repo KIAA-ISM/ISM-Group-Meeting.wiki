@@ -14,7 +14,7 @@ Team:
 
 **3. Gas-phase metalicity**
 
-Team:
+Team: Chengpeng Zhang
 
 **4. Gas in simulations**
 
