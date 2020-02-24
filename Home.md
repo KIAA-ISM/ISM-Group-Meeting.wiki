@@ -10,7 +10,7 @@ Team:
 
 **2. Gas excitation mechanisms**
 
-Team:
+Team: Jianan Li
 
 **3. Gas-phase metalicity**
 
