@@ -12,7 +12,7 @@ Team: David
 
 Team: Jianan Li
 
-**3. Gas-phase metalicity**
+**3. Gas-phase metallicity**
 
 Team: Chengpeng Zhang, Jing Dou
 
