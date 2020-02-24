@@ -6,7 +6,7 @@
 
 **1. Information from ionized gas**
 
-Team:
+Team: David
 
 **2. Gas excitation mechanisms**
 
