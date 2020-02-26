@@ -14,7 +14,7 @@ Team: Jianan Li
 
 **3. Gas-phase metallicity**
 
-Team: Chengpeng Zhang, Jing Dou
+Team: Chengpeng Zhang, Jing Dou, Qiong Li
 
 **4. Gas in simulations**
 
