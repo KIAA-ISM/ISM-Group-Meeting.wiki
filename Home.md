@@ -6,19 +6,19 @@
 
 **1. Information from ionized gas**
 
-Team: David
+Team: David, Dong Yang, Mingyang Zhuang, 
 
 **2. Gas excitation mechanisms**
 
-Team: Jianan Li
+Team: Jianan Li, Lulu Zhang, Bumhyun Lee, Yuanqi Liu
 
 **3. Gas-phase metallicity**
 
-Team: Chengpeng Zhang, Jing Dou, Qiong Li, Dewang Xu
+Team: Chengpeng Zhang, Jing Dou, Qiong Li, Dewang Xu, Yun Zheng
 
 **4. Gas in simulations**
 
-Team:
+Team: Shun Wang, Niankun Yu, Yang Li
 
 
 ***
