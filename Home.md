@@ -18,7 +18,7 @@ Team: Chengpeng Zhang, Jing Dou, Qiong Li, Dewang Xu, Yun Zheng
 
 **4. Gas in simulations**
 
-Team: Shun Wang, Niankun Yu, Yang Li
+Team: Shun Wang, Niankun Yu, Yang Li, Min Du
 
 
 ***
