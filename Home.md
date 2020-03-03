@@ -10,7 +10,7 @@ Team: David, Dong Yang, Mingyang Zhuang, Shravan Shetty
 
 **2. Gas excitation mechanisms**
 
-Team: Jianan Li, Lulu Zhang, Yuanqi Liu
+Team: Jianan Li, Lulu Zhang, Yuanqi Liu, Bumhyun Lee
 
 **3. Gas-phase metallicity**
 
