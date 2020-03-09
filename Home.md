@@ -6,7 +6,7 @@
 
 **1. Information from ionized gas**
 
-Team: David, Dong Yang, Mingyang Zhuang, Shravan Shetty
+Team: David, Dong Yang, Mingyang Zhuang, Shravan Shetty, Ruancun Li
 
 **2. Gas excitation mechanisms**
 
