@@ -22,8 +22,10 @@ Team: Shun Wang, Niankun Yu, Yang Li, Min Du，Zhongyi Man
 
 
 ***
-**Series II, Topic I. Information from ionized gas**
-###Title: Ionization Parameter and Diagnostic diagram
+## **Series II, Topic I. Information from ionized gas**
+
+
+Title: Ionization Parameter and Diagnostic diagram
 
 Presenter: Ming-Yang Zhuang
 
