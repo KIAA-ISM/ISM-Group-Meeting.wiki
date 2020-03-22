@@ -22,6 +22,45 @@ Team: Shun Wang, Niankun Yu, Yang Li, Min Du，Zhongyi Man
 
 
 ***
+**Series II, Topic I. Information from ionized gas**
+###Title: Ionization Parameter and Diagnostic diagram
+
+Presenter: Ming-Yang Zhuang
+
+Abstract:
+Ionization parameter is a critical value that determines the ionization state of the plasma in a nebular. It is usually measured by comparing two emission-lines from the same atomic species that are in different ionization states, including carbon, sulphur, silicon, neon, nitrogen and oxygen. Useful diagnostics in UV, optical and IR will be summarized. Combing information from different line ratios (e.g., ionization parameter, metallicity) also helps us better understand the relative contribution from star formation, shock and AGN to the observed emissions.
+
+ 
+
+Title: Physical conditions in diffuse nebulae using emission lines.
+
+Presenter: David Fernandez-Arenas
+
+Abstract: 
+A lot of the quantitative information that we have about the cosmos is the result of spectroscopy and the science of using spectra to make physical measurements. We can directly measure the temperature, density, pressure, or composition of a cloud of gas and many important topics in astrophysics involve the physics of ionized gases and the interpretation of their emission-line spectra. In particular, the study of diffuse nebulae (HII regions) allow us to probe the evolution of the elements, to study the physical conditions of the plasma and the star formation history in galaxies so this objects are very good laboratories to study the properties of interstellar gas. The spectrum of these HII regions are strong in HI recombination lines and [NII] and [O II] collisionally excited lines, but the strengths of [OIII] and [NII] lines may differ greatly. In this talk we will present the main physical properties of the HII regions in the extragalactic context, the physical ideas to determine the conditions of temperatures and densities of the plasma, and some problems related to atomic data in the determination of abundances.
+
+ 
+
+
+Title: Understanding the Origin of Diffused Ionized Gas
+
+Presenter: Shravan Shetty
+
+Abstract: 
+For some time astronomers have known of the existence of a layer of diffuse ionized gas extending up to a kpc above the disk of the Milky Way, called the Reynold's Layer.  This diffuse ionized gas (DIG) is known to significantly contribute to the observed H_alpha emission line of star-forming galaxies and severely contaminate their measured metallicity. The latter is particularly relevant today as astronomers leverage galaxy surveys using Integral-Field Spectrographs to study resolved metallicity gradients and its correlation with other galaxy properties. Hence understanding the properties and origin of DIG is becoming increasingly crucial for the development of the latest models for galaxy evolution. Many processes for the existence of DIGs have been proposed, such as the leaking of ionizing radiation from HII region, Cosmic rays, evolved stellar populations, etc.. However a consensus is yet to be reached. In this talk, we will be presenting the known properties of DIGs and will be discussing possible origins for their formation.
+
+ 
+
+
+Title: The Kinematics of Ionized Gas
+
+Presenter: Dong Yang
+
+Abstract:
+Gas inflow and outflow are expected to have a large influence on galaxies' evolution in simulations. However until now there are limited direct observations of the inflow or outflow motions of ionized gas. So why is it so hard and how do we get the kinematics of gas from its spectra? Besides galaxies, the turbulence is thought to affect the structure and density of the interstellar medium. It may mix the elements in the galaxy, quench star formation and so on. The turbulence origins from different physical processes, for example, the supernova, the stellar winds and feedback. In addition for the galaxies in group, they must interact with their surroundings. In this talk, we will present the ionized gas kinematics in different regimes and see its influence on galaxies.
+
+
+***
 ### Topic 5: Cosmic evolution of the gas content
 
 **1. Title: Metals enrichment in the gas around galaxies **
