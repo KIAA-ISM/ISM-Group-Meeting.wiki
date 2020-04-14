@@ -20,6 +20,34 @@ Team: Chengpeng Zhang, Jing Dou, Qiong Li, Dewang Xu, Yun Zheng, Toky,
 
 Team: Shun Wang, Niankun Yu, Yang Li, Min Du，Zhongyi Man
 
+***
+## **Series II, Topic II. Gas excitation mechanisms**
+
+**Speaker 1: Jianan Li**
+**Title: The physical conditions and heating mechanisms of the interstellar medium (ISM) at z~6**
+
+Recently, the most sensitive submm-to-mm wavelength interferometers, e.g., ALMA and NOEMA, have demonstrated their extreme power in detecting the main coolants of the ISM at z ≳ 6, e.g., the [O I]63,146μm, and [C II]158μm lines from the neutral ISM, the CO and water lines from the molecular ISM, and the [O III]88μm and [N II]122,205μm lines from the ionized ISM. These ISM emission lines serve as diagnostics of the physical and chemical conditions (e.g., the temperature, density, radiation field strength, and metallicity) of different gas phases and allow to discriminate between different gas heating mechanisms (e.g., UV heating, X-ray heating, cosmic-ray heating and mechanical heating by shocks). I will summarize recent ISM emission line detections from the z~6 quasars and high-z galaxies, and discuss the resulting ISM physical conditions and heating mechanisms. Observations of such ISM emission lines are critical in providing a detailed and unique diagnostic of the multi-phase ISM in the early universe.
+
+
+**Speaker 2: Lulu Zhang**
+**Title: Excitation and observation of molecular hydrogen and polycyclic aromatic hydrocarbon**
+
+The ISM is, to some degree, the most important component of galaxies, which is involving in the formation of stars and many other pivotal evolutionary processes in galaxies. For each of the distinct phases of ISM (e.g., HIM; H II regions WIM; WNM; CNM; molecular gas; dust), we have multi-bands observation to detect them respectively. For molecular gases (i.e., H2; CO; PAH), which are prevalent within ISM, we can observe them through both absorption and emission features in the visible, infrared, and sub-millimeter spectra to trace the conditions (e.g., temperature; density; ionization) in different parts of the ISM, and the evolution of the ISM. Our sub-group will focus on "Gas Excitation Mechanisms", and for my part, I will give an introduction of the excitation mechanisms of H2 and PAH, which are two of the most abundant molecular species within ISM. My presentation will mainly include: 1) Absorption of H2 at far-UV wavelengths and its emission by Infrared rotational-vibrational transitions between 1 and 28 μm, including the excitation mechanisms and their observations. 2) The excitation mechanisms of PAH molecules and their application to trace the SFR, molecular gas, etc.
+
+
+**Speaker 3: Yuanqi Liu**
+**Title: The mechanisms of radio emission from AGNs**
+
+The fraction of the bolometric emission in the radio spans a factor of approximately 10^5 across the different classes of AGNs. The most powerful radio emission in radio-loud quasars should be generated in AGNs, where relativistic jets launched. In radio-quiet quasars, radio emission comes from a wide range (or a combination) of possible mechanisms: star formation, low-power jets, accretion disk winds, and coronal disk emission. The radio power, morphology and spectral index provide an initial characterization of the emission, which depends on the resolution and redshift. Interferometers such as VLA and VLBA make it possible to resolve from arcsec to milliarcsecond (mas) at GHz frequency. In this talk, I will summarize the main results of radio observations to interpret the radio emission from AGNs.
+
+
+**Speaker 4: Bumhyun Lee**
+**Title: Physical conditions of molecular gas and line diagnostics**
+
+Molecular hydrogen (H2) is the most dominant form of interstellar molecular gas, and hence the most important fuel for star formation. However, it is difficult to observe H2 gas at low temperatures (~10 – 20 K) because H2 gas has no permanent electric dipole moment. Instead, we observe a variety of molecules (e.g., 12CO, 13CO, and HCN) to study molecular gas properties. In particular, various kinds of molecules have their own different excitation conditions (i.e., different temperature and density criteria depending on molecular species). Therefore, molecular line ratios can be used to probe the physical conditions of molecular gas (e.g., density, temperature, optical depth, and excitation mechanism). Many physical mechanisms (e.g., internal and external processes: stellar feedback, tidal interactions) can change the physical conditions of molecular gas. The line ratio analysis allows us to understand how the physical conditions of molecular gas are changed by various mechanisms. In this talk, I will discuss the physical conditions of molecular gas in interesting examples (e.g., starburst, AGN, tidal interactions, and ram pressure stripping) in the local universe.
+
+
+
 
 ***
 ## **Series II, Topic I. Information from ionized gas**
