@@ -93,6 +93,14 @@ Presenter: Dong Yang
 Abstract:
 Gas inflow and outflow are expected to have a large influence on galaxies' evolution in simulations. However until now there are limited direct observations of the inflow or outflow motions of ionized gas. So why is it so hard and how do we get the kinematics of gas from its spectra? Besides galaxies, the turbulence is thought to affect the structure and density of the interstellar medium. It may mix the elements in the galaxy, quench star formation and so on. The turbulence origins from different physical processes, for example, the supernova, the stellar winds and feedback. In addition for the galaxies in group, they must interact with their surroundings. In this talk, we will present the ionized gas kinematics in different regimes and see its influence on galaxies.
 
+Title:  Ionized gas in broad and narrow emission line region of AGNs
+
+Presenter: Ruancun Li
+
+Abstract:
+Ionized AGN gas is found at various locations, from very close to the central BH at
+$r\simeq 1000r_g$ and out to distances of several kpc from the nucleus. Most of the gas is directly exposed to the strong central source of radiation, making photoionization the dominant heating and ionization process. Dust grains are found at almost all locations beyond a distance of about 1 pc from the BH. Their properties are intimately related to the conditions in the ionized gas. Collisional ionization is another important process, especially in SF regions across the host galaxy. In this presentation I will first discuss foundations and frontiers of the above processes, including physical models and states of broad emission line region (BLR) and narrow emission line region (NLR). Then I will also summarize observed signatures of these ionized gas. 
+
 
 ***
 ### Topic 5: Cosmic evolution of the gas content
