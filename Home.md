@@ -18,7 +18,7 @@ Team: Chengpeng Zhang, Jing Dou, Qiong Li, Dewang Xu, Yun Zheng, Toky,
 
 **4. Gas in simulations**
 
-Team: Shun Wang, Niankun Yu, Yang Li, Min Du，Zhongyi Man
+Team: Shun Wang, Niankun Yu, Yang Li, Min Du
 
 ***
 ## **Series II, Topic II. Gas excitation mechanisms**
