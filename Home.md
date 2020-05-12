@@ -46,7 +46,7 @@ The fraction of the bolometric emission in the radio spans a factor of approxima
 
 **Speaker 4: Bumhyun Lee**
 
-**Title: Physical conditions of molecular gas and line diagnostics**
+**Title: Physical conditions of molecular gas and line ratio diagnostics**
 
 Molecular hydrogen (H2) is the most dominant form of interstellar molecular gas, and hence the most important fuel for star formation. However, it is difficult to observe H2 gas at low temperatures (~10 – 20 K) because H2 gas has no permanent electric dipole moment. Instead, we observe a variety of molecules (e.g., 12CO, 13CO, and HCN) to study molecular gas properties. In particular, various kinds of molecules have their own different excitation conditions (i.e., different temperature and density criteria depending on molecular species). Therefore, molecular line ratios can be used to probe the physical conditions of molecular gas (e.g., density, temperature, optical depth, and excitation mechanism). Many physical mechanisms (e.g., internal and external processes: stellar feedback, tidal interactions) can change the physical conditions of molecular gas. The line ratio analysis allows us to understand how the physical conditions of molecular gas are changed by various mechanisms. In this talk, I will discuss the physical conditions of molecular gas in interesting examples (e.g., starburst, AGN, tidal interactions, and ram pressure stripping) in the local universe.
 
