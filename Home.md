@@ -155,13 +155,13 @@ Next semester
 
 Title: Chemodynamics of Low-mass Galaxies Under Ram Pressure
 
-Author: Min Du (17 Feb 2020)
+Author: Min Du 
 
 Abstract: Low-mass galaxies should be strongly affected by the environment and the interactions with more massive galaxies. Ram pressure are commonly expected to be a force that strips gas efficiently, especially in low-mass galaxies. Metal-rich gas produced in starbursts was expected to be blowed out from the center of the dwarf galaxy potential by SN feedback, where they can be more easily stripped. However, recent numerical simulations found that the host galaxy’s halo pressure can confine metal-rich outflows rather than strip them, thus enrich the low-mass galaxies efficiently. I will overview the recent development of hydrodynamical works. The modern Smooth Particle Hydrodynamical (SPH) code is able to solve the problem rising from the "blob test". The wind tunnel technique is also applied to explore the galactic chemodynamics in a large parameter space. Moreover, many jellyfish galaxies are identified in advanced cosmological simulations, e.g., the IllustrisTNG. Thus, we can understand better about how ram pressure involves in the evolution of galaxies, especially low-mass ones.
 
 Title: Gas kinematics in ram pressure stripping galaxies
 
-Author: Bumhyun Lee (17 Feb 2020)
+Author: Bumhyun Lee 
 
 Abstract: Ram pressure stripping (RPS) is an external process in the dense environment (e.g., galaxy clusters), which can effectively remove the interstellar medium of galaxies. In addition, RPS can change star formation activity and hence galaxy evolution. Recent high-resolution H I and CO imaging studies found that strong ram pressure significantly affects gas morphology and distribution in galaxies. Gas kinematics is also expected to be disturbed by ram pressure. In my talk, I will present recent observational results of gas kinematics in RPS galaxies, with H I and CO data. I will also discuss how strong ram pressure can affects gas kinematics in RPS galaxies.
 
