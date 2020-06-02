@@ -22,7 +22,7 @@ Team: Shun Wang, Niankun Yu, Yang Li, Min Du
 
 
 ***
-## **Series II, Topic III.   Gas-phase metallicity**
+## **Series II, Topic III.   Gas-phase metallicity (20 June -- )**
 
 **Chengpeng Zhang: The measurement of gas-phase metallicity**
 
