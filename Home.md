@@ -20,6 +20,36 @@ Team: Chengpeng Zhang, Jing Dou, Qiong Li, Dewang Xu, Yun Zheng, Toky,
 
 Team: Shun Wang, Niankun Yu, Yang Li, Min Du
 
+
+***
+## **Series II, Topic III.   Gas-phase metallicity**
+
+**Chengpeng Zhang: The measurement of gas-phase metallicity**
+
+The evolution of the chemical properties of the interstellar and intergalactic medium across the cosmic epochs provides unique information on the evolutionary processes driving the formation and evolution of galaxies. The precisely measurement and calibration of the gas-phase metallicity is a key step for further understanding the chemical evolution and scaling relations of galaxies. In this talk, I will provide a brief overview of the methods used to infer the metallicity and chemical abundances of the gaseous phase, including the direct method based on electron temperature, the abundances from metal recombination lines, photoionization models, strong line calibrations, and the measurement from absorption lines. I will also give a brief comparison among the different methods.
+
+
+**Jing Dou: Metallicity scaling relations in galaxies and chemical models**
+
+The chemical evolution of the galaxies, including the relative chemical abundances in gas and stars, their spatial distribution and dependence on various galactic properties, environment, provides unique information on galaxy formation and evolution. In this talk, I will show the most important observed scaling relations between galaxy metallicity and galaxy properties, including the mass-metallicity relation (MZR), the so-called Fundamental Metallicity Relation(FMR), the gas FMR and their evolution with cosmic time. Then I will discuss how to use analytical models to interpret these scaling relations. In particular, I will demonstrate a simple analytical model, gas regulator model or bathtub model. This toy model has successfully reproduced the observed MZR and FMR, and hence provides critical constraints on the key processes in galaxy evolution, i.e. star formation and quenching, gas inflow and outflow.
+
+
+**Qiong Li:  Metal in Lyα nebulae: AGN, cooling or outflow?**
+
+Lyα nebulae are characterized by extended Lyα emission on scales up to hundreds of kiloparsecs. The total integrated luminosity in nebulae can exceed 10^43 erg s^−1, that is, more than 10^10 L_solar of energy is emitted in just the Lyα line itself. Various mechanisms have been proposed to explain the observed emission, including photoionization by either powerful AGNs or starbursts, shocks produced by supernova driven winds, and cooling radiation from gas falling into a dark matter halo. CO observations with ALMA and JVLA, and red-sensitive observations of extended and broad metal-line emission, could provide decisive evidence for the outflow scenario. Overall, the simultaneous and detailed studies of the kinematics, metallicity, luminosity and abundance of the Lyα nebula provide us an indispensable opportunity to understand the interactions between the galaxies hosting AGN at high redshift and the gas that surrounds and fuels them.
+
+
+**Dewang Xu: The metallicity of the cicumgalactic medium**
+
+The CGM plays an important role in our understanding of galaxy evolution. It is a bridge between ISM and IGM. The CGM is similar with ISM, which is also a mixture of gas and dust. I will introduce how can we derive the metallicity from CGM gas and dust. Then I will talk about the relationship between ISM and CGM gas metallicities. At last, I will talk about the dependence of CGM metallicity on the environment.
+
+
+**Yun Zheng: Resolved gas-phase metallicity with IFU**
+
+The resolved gas-phase metallicity is a key clue to learn how galaxies evolve. There are some processes which can influence the chemical evolution. For example, star formation and feedback, gas inflows, and outflows. For the star formation process, the gas convert into massive stars and return metal-enriched gas by stellar feedback. The feedback-driven gas outflows can make a metal loss. The inflow gas from the surrounding environment are lower-metallicity. I will talk about how can we learn about star formation and gas flow with the resolved gas-phase metallicity and how can the environment influence the metallicity in galaxies.
+
+
+
 ***
 ## **Series II, Topic II. Gas excitation mechanisms**
 
