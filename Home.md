@@ -39,7 +39,7 @@ The chemical evolution of the galaxies, including the relative chemical abundanc
 Lyα nebulae are characterized by extended Lyα emission on scales up to hundreds of kiloparsecs. The total integrated luminosity in nebulae can exceed 10^43 erg s^−1, that is, more than 10^10 L_solar of energy is emitted in just the Lyα line itself. Various mechanisms have been proposed to explain the observed emission, including photoionization by either powerful AGNs or starbursts, shocks produced by supernova driven winds, and cooling radiation from gas falling into a dark matter halo. CO observations with ALMA and JVLA, and red-sensitive observations of extended and broad metal-line emission, could provide decisive evidence for the outflow scenario. Overall, the simultaneous and detailed studies of the kinematics, metallicity, luminosity and abundance of the Lyα nebula provide us an indispensable opportunity to understand the interactions between the galaxies hosting AGN at high redshift and the gas that surrounds and fuels them.
 
 
-**Dewang Xu: The metallicity of the cicumgalactic medium**
+**Dewang Xu: The metallicity of the circumgalactic medium**
 
 The CGM plays an important role in our understanding of galaxy evolution. It is a bridge between ISM and IGM. The CGM is similar with ISM, which is also a mixture of gas and dust. I will introduce how can we derive the metallicity from CGM gas and dust. Then I will talk about the relationship between ISM and CGM gas metallicities. At last, I will talk about the dependence of CGM metallicity on the environment.
 
