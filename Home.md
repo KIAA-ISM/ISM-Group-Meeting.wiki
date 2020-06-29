@@ -20,6 +20,41 @@ Team: Chengpeng Zhang, Jing Dou, Qiong Li, Dewang Xu, Yun Zheng, Toky,
 
 Team: Shun Wang, Niankun Yu, Yang Li, Min Du
 
+***
+## **Series II, Topic IV. Gas in simulations (20 July 2020-)**
+
+**Speaker: Shun Wang**
+
+Title: Simulations on galaxies under environmental effects
+
+Abstract:
+
+   I’ll introduce several simulations that focus on the different environmental effects on the gas of galaxies. The environmental effects that are studied include ram pressure stripping, tidal interaction, starvation, thermal evaporation and preprocessing. Through these studies we show the power of numerical simulations to reproduce the behavior of galaxies under environmental effects in the real universe, as well as help to understand how environmental effects act on galaxies and the parameter dependence. Also, we obtain knowledge of how galaxies’ stellar component, star formation and morphology respond to the environmental effects. Furthermore, we see implications on galaxy evolution and transformation in certain environments. 
+
+**Speaker: Min Du**
+
+Title: Hydrodynamics in the TNG50 cosmological simulation
+
+Abstract:
+
+   The unprecedented resolution of the TNG50 run in the IllustrisTNG suite enables us to model galaxies to a great detail and a nice statistic. The median spatial resolution of star-forming ISM gas reaches ∼100−140 parsecs. I will overview the recent studies on the TNG50. These results illustrate how cold gas content and its evolution provides strong constraints on key galaxy growth and feedback processes in current models. And how the outflows driven by joining stellar feedback and black hole feed back regulate the formation and evolution of galaxies. The properties of multiphase outflows are studies. I will also discuss the relation between outflows and galaxy properties. The structural and kinematical evolution of star forming galaxies are investigated across cosmic. 
+
+**Speaker: Niankun Yu**
+
+Title: Atomic Gas Distribution and H I global Profiles in Simulation
+
+Abstract:
+
+   The distribution of atomic gas in galaxies is various, thus we could observe symmetric and asymmetric, Gaussian and double-horn profiles. The shape of rotation curve will also make a difference to the observed H I profile (Roberts 1978). From these simple global profiles, we could derive the recession velocity, line width, total flux, asymmetry and concentration parameters. I will introduce different types of gas distribution and global profile according to observation. Then summarize a series of works in recovering observed H I profile, such as Busy Function. Hydrodynamical simulations, such as NIHAO project, make large progress in mimicking the gas distribution in galaxies of different Hubble type. Dutton et al. 2019 argued that the traditional line width W_50 tends to underestimate the maximum rotation velocity. Generally, the distribution of atomic gas, the shape of global profile and the line width function from simulations are consistent with observation. 
+
+**Speaker: Yang Li**
+
+Title: The rotation (mis)alignment of star and gas in simulation and observations
+
+Abstract:
+
+   Recent IFS observations have found that about 11% of galaxies show star–gas misalignment. Observations suggest that misalignment can be formed if a galaxy accretes gas from a neighboring galaxy or from large-scale filaments in misaligned fashions. Numerical simulations also uncovered the possible origins of this situation using galaxies with a wide variety of physical properties. I will introduce the dependence of misalignment fraction on stellar mass, morphologies, environment, gas content, merger stage, bar structure et. al. The misaligned rotating components, especially molecular gas and stellar disk, always underlies unstable evolutionary history of galaxies. I will also briefly illustrate the observational phenomenon or results of the misalignment between star and gas and compare it with the simulations.
+
 
 ***
 ## **Series II, Topic III.   Gas-phase metallicity (15 June 2020-- )**
