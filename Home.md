@@ -5,10 +5,11 @@
 ### ISM discussion Series 3:
 **Please propose your topic below**
 
-** Example: 
+------------------------
+ Example: 
 
-** star formation in different internal/external environment:  AAA, BBB **
-
+ star formation in different internal/external environment: name1, name2
+---------------------
 
 
 *** 
