@@ -54,11 +54,11 @@ Abstract:
 
 **Speaker: Niankun Yu**
 
-Title: Atomic Gas Distribution and H I global Profiles in Simulation
+Title: Simulated Global Profiles of H I 21 cm
 
 Abstract:
 
-   The distribution of atomic gas in galaxies is various, thus we could observe symmetric and asymmetric, Gaussian and double-horn profiles. The shape of rotation curve will also make a difference to the observed H I profile (Roberts 1978). From these simple global profiles, we could derive the recession velocity, line width, total flux, asymmetry and concentration parameters. I will introduce different types of gas distribution and global profile according to observation. Then summarize a series of works in recovering observed H I profile, such as Busy Function. Hydrodynamical simulations, such as NIHAO project, make large progress in mimicking the gas distribution in galaxies of different Hubble type. Dutton et al. 2019 argued that the traditional line width W_50 tends to underestimate the maximum rotation velocity. Generally, the distribution of atomic gas, the shape of global profile and the line width function from simulations are consistent with observation. 
+   Atomic gas is quite important to trace the rotation velocity and gas distribution in galaxies. Global H I 21 cm spectra is available for thousands of nearby galaxies, and we could obtain more spectra with the new facilities, such as FAST, Apertif and SKA. We could derive the central velocity, total flux, line width and asymmetry parameters from these 2D spectra. Large progress has been made to generate analytical or parametric models to recover atomic gas profiles we have observed, and the deviations of measurements from models and standard method are no larger than 10%. I review the models and different ways to fit real spectra in observation. Asymmetry parameters are defined in various ways, but they are generally correlated.
 
 **Speaker: Yang Li**
 
