@@ -8,13 +8,13 @@
 
  Example: 
 
- 1) star formation in different internal/external environments : Mingyang (star formation in outflows), name2
+ 1) star formation in different internal/external environments : Mingyang (star formation in outflows), 
 
- 2) production and/or processing of molecules within different environments : name1, name2
+ 2) production and/or processing of molecules within different environments : name1, name2, 
 
  3) A brief review of various ways to measure the dynamical mass or halo mass of nearby galaxies: Niankun Yu, 
 
-
+ 4) spatial distribution of star formation within galaxies: Shun Wang, 
 
 *** 
 ### ISM discussion Series 2:
