@@ -8,7 +8,8 @@
 
  Example: 
 
- star formation in different internal/external environment: name1, name2
+ star formation in different internal/external environments : name1, name2
+ production and/or processing of molecules within different environments : name1, name2
 
 
 
