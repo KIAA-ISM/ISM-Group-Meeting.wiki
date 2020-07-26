@@ -44,14 +44,6 @@ Abstract:
 
    I’ll introduce several simulations that focus on the different environmental effects on the gas of galaxies. The environmental effects that are studied include ram pressure stripping, tidal interaction, starvation, thermal evaporation and preprocessing. Through these studies we show the power of numerical simulations to reproduce the behavior of galaxies under environmental effects in the real universe, as well as help to understand how environmental effects act on galaxies and the parameter dependence. Also, we obtain knowledge of how galaxies’ stellar component, star formation and morphology respond to the environmental effects. Furthermore, we see implications on galaxy evolution and transformation in certain environments. 
 
-**Speaker: Min Du**
-
-Title: Hydrodynamics in the TNG50 cosmological simulation
-
-Abstract:
-
-   The unprecedented resolution of the TNG50 run in the IllustrisTNG suite enables us to model galaxies to a great detail and a nice statistic. The median spatial resolution of star-forming ISM gas reaches ∼100−140 parsecs. I will overview the recent studies on the TNG50. These results illustrate how cold gas content and its evolution provides strong constraints on key galaxy growth and feedback processes in current models. And how the outflows driven by joining stellar feedback and black hole feed back regulate the formation and evolution of galaxies. The properties of multiphase outflows are studies. I will also discuss the relation between outflows and galaxy properties. The structural and kinematical evolution of star forming galaxies are investigated across cosmic. 
-
 **Speaker: Niankun Yu**
 
 Title: Simulated Global Profiles of H I 21 cm
@@ -59,6 +51,14 @@ Title: Simulated Global Profiles of H I 21 cm
 Abstract:
 
    Atomic gas is quite important to trace the rotation velocity and gas distribution in galaxies. Global H I 21 cm spectra is available for thousands of nearby galaxies, and we could obtain more spectra with the new facilities, such as FAST, Apertif and SKA. We could derive the central velocity, total flux, line width and asymmetry parameters from these 2D spectra. Large progress has been made to generate analytical or parametric models to recover atomic gas profiles we have observed, and the deviations of measurements from models and standard method are no larger than 10%. I review the models and different ways to fit real spectra in observation. Asymmetry parameters are defined in various ways, but they are generally correlated.
+
+**Speaker: Min Du**
+
+Title: Hydrodynamics in the TNG50 cosmological simulation
+
+Abstract:
+
+   The unprecedented resolution of the TNG50 run in the IllustrisTNG suite enables us to model galaxies to a great detail and a nice statistic. The median spatial resolution of star-forming ISM gas reaches ∼100−140 parsecs. I will overview the recent studies on the TNG50. These results illustrate how cold gas content and its evolution provides strong constraints on key galaxy growth and feedback processes in current models. And how the outflows driven by joining stellar feedback and black hole feed back regulate the formation and evolution of galaxies. The properties of multiphase outflows are studies. I will also discuss the relation between outflows and galaxy properties. The structural and kinematical evolution of star forming galaxies are investigated across cosmic. 
 
 **Speaker: Yang Li**
 
