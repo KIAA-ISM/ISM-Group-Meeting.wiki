@@ -19,6 +19,7 @@
 
  **5) Metallicity gradients on galactic scales: Juan Molina Tobar**
 
+ **6) Physical conditions of the ISM: Jianan Li
 *** 
 ### ISM discussion Series 2:
 
