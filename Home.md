@@ -11,13 +11,13 @@
 
    a. Mingyang (star formation inside outflows);
 
- 2) production and/or processing of molecules within different environments : Lulu Zhang, 
+ **2) production and/or processing of molecules within different environments : Lulu Zhang,**
 
- 3) A brief review of various ways to measure the dynamical mass or halo mass of nearby galaxies: Niankun Yu, 
+ **3) A brief review of various ways to measure the dynamical mass or halo mass of nearby galaxies: Niankun Yu,**
 
- 4) spatial distribution of star formation within galaxies: Shun Wang, 
+ **4) spatial distribution of star formation within galaxies: Shun Wang,**
 
- 5) Metallicity gradients on galactic scales: Juan Molina Tobar
+ **5) Metallicity gradients on galactic scales: Juan Molina Tobar**
 
 *** 
 ### ISM discussion Series 2:
