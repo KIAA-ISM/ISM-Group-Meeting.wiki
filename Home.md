@@ -9,7 +9,7 @@
 
  **1) star formation in different internal/external environments :**
 
-   a. Mingyang (star formation inside outflows);
+   a. Mingyang (star formation inside outflows); Yun Zheng
 
  **2) production and/or processing of molecules within different environments : Lulu Zhang,**
 
