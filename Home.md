@@ -16,6 +16,8 @@
 
  4) spatial distribution of star formation within galaxies: Shun Wang, 
 
+ 5) Metallicity gradients on galactic scales: Juan Molina Tobar
+
 *** 
 ### ISM discussion Series 2:
 
