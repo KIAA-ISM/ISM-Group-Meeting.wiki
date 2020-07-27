@@ -9,11 +9,11 @@
 
  **1) star formation in different internal/external environments :**
 
-   a. Mingyang (star formation inside outflows); Yun Zheng
+   a. Mingyang (star formation inside outflows); Yun Zheng; Yang Li
 
  **2) production and/or processing of particles within different environments : Lulu Zhang, Yuanqi Liu**
 
- **3) A brief review of various ways to measure the dynamical mass or halo mass of nearby galaxies: Niankun Yu,**
+ **3) A brief review of various ways to measure the dynamical mass or halo mass of nearby galaxies: Niankun Yu,
 
  **4) spatial distribution of star formation within galaxies: Shun Wang,Dong Yang
 
