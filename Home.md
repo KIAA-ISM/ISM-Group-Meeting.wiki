@@ -11,7 +11,7 @@
 
    a. Mingyang (star formation inside outflows); Yun Zheng
 
- **2) production and/or processing of molecules within different environments : Lulu Zhang,**
+ **2) production and/or processing of particles within different environments : Lulu Zhang, Yuanqi Liu**
 
  **3) A brief review of various ways to measure the dynamical mass or halo mass of nearby galaxies: Niankun Yu,**
 
