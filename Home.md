@@ -1,5 +1,6 @@
 # ISM group meeting
 **Welcome to the ISM Group Meeting agenda!**
+> Status: we are closing up Series 2 and proposing Series 3. Roll down this page to find out more!
 
 > [Game Rules.](https://github.com/KIAA-ISM/ISM-Group-Meeting/wiki/Rules)
 
