@@ -1,5 +1,6 @@
 # ISM group meeting
 **Welcome to the ISM Group Meeting agenda!**
+
 [Here you can find the game rules.](https://github.com/KIAA-ISM/ISM-Group-Meeting/wiki/Rules)
 
 *** 
