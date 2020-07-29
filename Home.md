@@ -5,7 +5,7 @@
 
 Here you can find the past series:
 
-[Series II (2019 fall)](https://github.com/KIAA-ISM/ISM-Group-Meeting/wiki/history_series2_fall2019)
+[Series 1 (2019 fall)](https://github.com/KIAA-ISM/ISM-Group-Meeting/wiki/history_series2_fall2019)
 
 *** 
 ### ISM discussion Series 3:
