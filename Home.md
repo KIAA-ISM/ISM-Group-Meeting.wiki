@@ -15,7 +15,7 @@
 
  **3) A brief review of various ways to measure the dynamical mass or halo mass of nearby galaxies: Niankun Yu,**
 
- **4) spatial distribution of star formation within galaxies: Shun Wang, Dong Yang, Bumhyun Lee**
+ **4) spatial distribution of star formation within galaxies: Shun Wang, Dong Yang, Bumhyun Lee, Chengpeng Zhang**
 
  **5) Metallicity gradients on galactic scales: Juan Molina Tobar**
 
