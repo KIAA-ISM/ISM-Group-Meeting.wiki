@@ -1,12 +1,12 @@
 # ISM group meeting
 **Welcome to the ISM Group Meeting agenda!**
 
-[Here you can find the game rules.](https://github.com/KIAA-ISM/ISM-Group-Meeting/wiki/Rules)
+> [Game Rules.](https://github.com/KIAA-ISM/ISM-Group-Meeting/wiki/Rules)
 
-Here you can find the past series:
+> Archaeology:
 
-[Series 1 (2019 fall)](https://github.com/KIAA-ISM/ISM-Group-Meeting/wiki/history_series2_fall2019)
-
+> [Series 1 (2019 fall)](https://github.com/KIAA-ISM/ISM-Group-Meeting/wiki/history_series2_fall2019)
+> [BS (before series)](https://github.com/KIAA-ISM/ISM-Group-Meeting/wiki/history_longlongpast)
 *** 
 ### ISM discussion Series 3:
 **Please propose your topic below**
