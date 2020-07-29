@@ -3,6 +3,10 @@
 
 [Here you can find the game rules.](https://github.com/KIAA-ISM/ISM-Group-Meeting/wiki/Rules)
 
+Here you can find the past series:
+
+[Series II (2019 fall)](https://github.com/KIAA-ISM/ISM-Group-Meeting/wiki/history_series2_fall2019)
+
 *** 
 ### ISM discussion Series 3:
 **Please propose your topic below**
