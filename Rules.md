@@ -8,7 +8,7 @@
 
 * The SOC consists of faculties at the moment: Luis, Ran, Yingjie, and Jing.
 
-* Each season, we vote to select the top 3 presentations. The corresponding presenters are invited to write reviews on the topic of the presentation. The reviews are put on astro-wiki. 
+* Each season, we vote to select the top 3 presentations [(see past glories)](https://github.com/KIAA-ISM/ISM-Group-Meeting/wiki/best_presentations_of_season). The corresponding presenters are invited to write reviews on the topic of the presentation. The reviews are put on astro-wiki. 
 
 * Each year, we vote for the top 3 reviews and award a prize.
 
