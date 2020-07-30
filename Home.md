@@ -26,6 +26,7 @@
  **5) Metallicity gradients on galactic scales: Juan Molina Tobar**
 
  **6) Physical conditions of the ISM: Jianan Li**
+ **7) Understand quenching using the structural properties of galaxies: Dewang Xu**
 
 *** 
 ### ISM discussion Series 2:
