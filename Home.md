@@ -15,7 +15,7 @@
 
  **1) star formation in different internal/external environments :**
 
-   a. Mingyang (star formation inside outflows); Yun Zheng; Yang Li
+   a. Mingyang (star formation inside outflows); Yun Zheng; Yang Li; Jing Dou
 
  **2) production and/or processing of particles within different environments : Lulu Zhang, Yuanqi Liu**
 
