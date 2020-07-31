@@ -23,7 +23,7 @@
 
  **4) spatial distribution of star formation within galaxies: Shun Wang, Dong Yang, Bumhyun Lee, Chengpeng Zhang, Zezhong Liang**
 
- **5) Metallicity gradients on galactic scales: Juan Molina Tobar**
+ **5) Metallicity gradients on galactic scales: Juan Molina Tobar, Hassen Yesuf**
 
  **6) Physical conditions of the ISM: Jianan Li**
 
