@@ -46,7 +46,7 @@ Team: Chengpeng Zhang, Jing Dou, Qiong Li, Dewang Xu, Yun Zheng, Toky,
 
 **4. Gas in simulations**
 
-Team: Shun Wang, Niankun Yu, Yang Li, Min Du
+Team: Shun Wang, Niankun Yu, Min Du, Li Yang
 
 ***
 ## **Series II, Topic IV. Gas in simulations (20 July 2020-)**
