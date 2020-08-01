@@ -9,7 +9,7 @@
 >  [BS (before series)](https://github.com/KIAA-ISM/ISM-Group-Meeting/wiki/history_longlongpast)
 *** 
 ### ISM discussion Series 3:
-** Topics after adjustment:**
+**Program:**
 * 1) star formation and quenching and their conditions : Mingyang (star formation inside outflows); Yun Zheng; Yang Li; Jing Dou; Dewang Xu (galactic structures); Niankun Yu (dynamic mass)
 
 * 2) spatial distribution of star formation within galaxies: Shun Wang, Dong Yang, Bumhyun Lee, Chengpeng Zhang, Zezhong Liang
