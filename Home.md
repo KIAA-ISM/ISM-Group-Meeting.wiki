@@ -16,7 +16,7 @@
 
 * 3) Metallicity gradients on galactic scales: Juan Molina Tobar, Hassen Yesuf
 
-* 4) production and/or processing of particles within different environments : Lulu Zhang, Yuanqi Liu, Jianan Li (Physical conditions of the ISM)
+* 4) production and/or processing of particles within different environments : Lulu Zhang, Yuanqi Liu, Jianan Li (Physical conditions of the ISM), Ruancun Li
 
 
 > **The proposal received: **
