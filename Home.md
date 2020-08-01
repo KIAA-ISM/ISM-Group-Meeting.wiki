@@ -9,25 +9,34 @@
 >  [BS (before series)](https://github.com/KIAA-ISM/ISM-Group-Meeting/wiki/history_longlongpast)
 *** 
 ### ISM discussion Series 3:
-**Please propose your topic below**
+** Topics after adjustment:**
+* 1) star formation and quenching and their conditions : Mingyang (star formation inside outflows); Yun Zheng; Yang Li; Jing Dou; Dewang Xu (galactic structures); Niankun Yu (dynamic mass)
+
+* 2) spatial distribution of star formation within galaxies: Shun Wang, Dong Yang, Bumhyun Lee, Chengpeng Zhang, Zezhong Liang
+
+* 3) Metallicity gradients on galactic scales: Juan Molina Tobar, Hassen Yesuf
+
+* 4) production and/or processing of particles within different environments : Lulu Zhang, Yuanqi Liu, Jianan Li (Physical conditions of the ISM)
 
 
+> **The proposal received: **
 
- **1) star formation in different internal/external environments :**
+> 1) star formation in different internal/external environments:
 
-   a. Mingyang (star formation inside outflows); Yun Zheng; Yang Li; Jing Dou
+>    a. Mingyang (star formation inside outflows); Yun Zheng; Yang Li; Jing Dou
 
- **2) production and/or processing of particles within different environments : Lulu Zhang, Yuanqi Liu**
+> 2) production and/or processing of particles within different environments : Lulu Zhang, Yuanqi Liu
 
- **3) A brief review of various ways to measure the dynamical mass or halo mass of nearby galaxies: Niankun Yu,**
+> 3) A brief review of various ways to measure the dynamical mass or halo mass of nearby galaxies: Niankun Yu,
 
- **4) spatial distribution of star formation within galaxies: Shun Wang, Dong Yang, Bumhyun Lee, Chengpeng Zhang, Zezhong Liang**
+> 4) spatial distribution of star formation within galaxies: Shun Wang, Dong Yang, Bumhyun Lee, Chengpeng Zhang, Zezhong Liang
 
- **5) Metallicity gradients on galactic scales: Juan Molina Tobar, Hassen Yesuf**
+> 5) Metallicity gradients on galactic scales: Juan Molina Tobar, Hassen Yesuf
 
- **6) Physical conditions of the ISM: Jianan Li**
+> 6) Physical conditions of the ISM: Jianan Li
 
- **7) Understand quenching using the structural properties of galaxies: Dewang Xu**
+> 7) Understand quenching using the structural properties of galaxies: Dewang Xu
+
 
 *** 
 ### ISM discussion Series 2:
