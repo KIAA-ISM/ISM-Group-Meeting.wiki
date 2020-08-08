@@ -86,11 +86,11 @@ Abstract:
 
 **Speaker: Yang Li**
 
-Title: The rotation (mis)alignment of star and gas in simulation and observations
+Title: Evolution of gas and star-formation in simulations
 
 Abstract:
 
-   Recent IFS observations have found that about 11% of galaxies show star–gas misalignment. Observations suggest that misalignment can be formed if a galaxy accretes gas from a neighboring galaxy or from large-scale filaments in misaligned fashions. Numerical simulations also uncovered the possible origins of this situation using galaxies with a wide variety of physical properties. I will introduce the dependence of misalignment fraction on stellar mass, morphologies, environment, gas content, merger stage, bar structure et. al. The misaligned rotating components, especially molecular gas and stellar disk, always underlies unstable evolutionary history of galaxies. I will also briefly illustrate the observational phenomenon or results of the misalignment between star and gas and compare it with the simulations.
+   Galaxy mergers are at the foundation of the hierarchical model for structure formation. There exists a rich body of theoretical predictions and observational evidence linking mergers to triggering and accelerating gas evolution. Merging galaxies exhibit enhanced morphological disturbances, increased atomic and molecular gas fractions, elevated AGN fractions, and enhanced SFRs. Numerical simulations provide a controlled environment to experiment and investigate the physical process at play during a galaxy merger. Simulations of gas-rich disk galaxy mergers have provided quantitative insights to gas inflows and starburst under idealized conditions. We will discuss the how galaxy  interaction, mainly mergers or fly-by, affect the motion of gas based on simulations with different models. Several mechanisms to trigger gas inflow are discussed, both for major and minor merger. We also introduce some simulation results that described the impact of gas-rich mergers on star formation and gas fraction, and compare them to the observations.
 
 
 ***
