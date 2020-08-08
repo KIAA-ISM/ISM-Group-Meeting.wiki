@@ -86,7 +86,7 @@ Abstract:
 
 **Speaker: Yang Li**
 
-Title: Evolution of gas and star-formation in simulations
+Title: Evolution of gas and star-formation in galaxy mergers
 
 Abstract:
 
