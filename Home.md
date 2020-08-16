@@ -51,7 +51,7 @@ Team: Jianan Li, Lulu Zhang, Yuanqi Liu, Bumhyun Lee
 
 **3. Gas-phase metallicity**
 
-Team: Chengpeng Zhang, Jing Dou, Qiong Li, Dewang Xu, Yun Zheng, Toky, 
+Team: Chengpeng Zhang, Jing Dou, Qiong Li, Dewang Xu, Yun Zheng
 
 **4. Gas in simulations**
 
