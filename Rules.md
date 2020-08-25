@@ -4,7 +4,7 @@
 
 * It is organized in Series. Roughly one serie per semester, 5 topics per serie, and 4-7 presentations per topic. The topics are decided at least one month before the Serie starts. We tried two ways of deciding the topics so far: arranged by the SOC, and proposed by the ISM folks. 
 
-* Each topic is presented by a team with a captain selected by team members. The captain need send a program with title and abstract of each presentation 3 weeks in advance to the SOC. 
+* Each topic is presented by a team with a captain selected by team members. The captain need send a program with title and abstract of each presentation 2 weeks in advance to the SOC. 
 
 * The SOC consists of faculties at the moment: Luis, Ran, Yingjie, and Jing.
 
