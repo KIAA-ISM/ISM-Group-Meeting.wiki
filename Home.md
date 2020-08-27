@@ -11,7 +11,7 @@
 *** 
 ### ISM discussion Series 3:
 **Program:**
-* 1) star formation and quenching and their conditions : Mingyang (star formation inside outflows); Yun Zheng; Yang Li; Jing Dou; Dewang Xu (galactic structures); Niankun Yu (dynamic mass)
+* 1) star formation and quenching and their conditions : Mingyang (star formation inside outflows); Yun Zheng; Jing Dou; Dewang Xu (galactic structures); Niankun Yu (dynamic mass), Yang Li (PSB)
 
 * 2) spatial distribution of star formation within galaxies: Shun Wang, Dong Yang, Bumhyun Lee, Chengpeng Zhang, Zezhong Liang
 
