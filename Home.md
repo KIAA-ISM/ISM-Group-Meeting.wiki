@@ -23,47 +23,44 @@
 
 ### Section 1: star formation and quenching and their conditions (7 Sep-)
 
-Title: On the Determination of Dynamical Mass and Related Scaling Relations 
+**Title: On the Determination of Dynamical Mass and Related Scaling Relations **
 
-Presenter: Niankun Yu 
+**Presenter: Niankun Yu **
 
 Abstract: The mass of galaxies is one of the most fundamental quantities, which plays a primary role in galaxy formation and evolution. It is relatively easy to measure the stellar mass and gas mass, but measuring the dynamical mass is much more complex because it is a combination of visible and invisible matters. For gas-rich systems, extended rotation curve (usually traced by H I 21 cm) and baryonic mass could be used to disentangle the dark matter distribution, then the mass at any radius could be measured. For gas-poor systems, the distribution and motion of satellite galaxies, stellar component, globular cluster or planetary nebulae could constrain the total dynamical mass. The dynamical mass measured at extended radius is tightly related to the stellar mass and rotation velocity. The measurements of dynamical mass will be introduced and related scaling relations are discussed. 
  
-Title： Key scaling relations in star formation and quenching 
-Presenter: Jing Dou 
+**Title： Key scaling relations in star formation and quenching **
+**Presenter: Jing Dou **
 
+Abstract:
 In observations, there are several key scaling relations related to star formation and quenching processes in galaxies, including star formation law or Kennicutt-Schmidt (KS) relation which describes the correlation between SFR surface density and gas mass surface density; star-forming main sequence, which describes the tight relation between SFR and stellar mass of the star forming galaxies; molecular gas main sequence, which describes the correlation between molecular gas mass and stellar mass; extended KS relation, which describes the correlation between SFR and the combination of gas mass and stellar mass. These relations are observed to hold not only on global scales, but also on kpc and sub-kpc scales. I will introduce recent development in this area and discuss the implications of these results on our understanding of star formation and quenching.   
  
 
-Title: Star formation Inside the Outflows 
+**Title: Star formation Inside the Outflows **
 
-Presenter: Mingyang Zhuang 
+**Presenter: Mingyang Zhuang **
 
 Abstract:
-
 Driven by stellar processes and active galactic nucleus (AGN) activity, outflows are ubiquitious at both nearby and distant Universe. Fast outflows are often regarded as plausible negative-feedback processes that heat and expel the gas and eventually quench the galaxy. On the other hand, the compression of the interstellar medium by outflows could induce star formation. More interestingly, the detection of molecular phase of gas inside outflows provides essential support for in situ star formation. I will introduce observational supports for this scenario and its implication. 
  
 
-Title: star formation quenching in cluster galaxies 
+**Title: star formation quenching in cluster galaxies **
  
-Presenter: Yun Zheng 
+**Presenter: Yun Zheng **
 
-Abstract:
-
-Environment plays an important role in driving the evolution of galaxies. The red early-type galaxies dominate the cores of clusters, and the fraction of star-forming galaxies increases steadily with the projected cluster-centric radius. The spiral distribution of galaxies in clusters supports that environment contributes to quenching the star formation in galaxies.  The observation of galaxies shows that, since z~0.5, the fraction of S0s in cluster increases, and the fraction of spirals declines, while the fraction of ellipticals remains constant. The relative simulation study suggested that spirals transform into S0s when they move from field into cluster. A lot of physical mechanisms that remove gas and quenching star formation in cluster environment have been proposed, for example, ram-pressure stripping, starvation, harassment, and tidal interaction. I will introduce both observation and simulation works about the physical mechanisms. 
+Abstract: Environment plays an important role in driving the evolution of galaxies. The red early-type galaxies dominate the cores of clusters, and the fraction of star-forming galaxies increases steadily with the projected cluster-centric radius. The spiral distribution of galaxies in clusters supports that environment contributes to quenching the star formation in galaxies.  The observation of galaxies shows that, since z~0.5, the fraction of S0s in cluster increases, and the fraction of spirals declines, while the fraction of ellipticals remains constant. The relative simulation study suggested that spirals transform into S0s when they move from field into cluster. A lot of physical mechanisms that remove gas and quenching star formation in cluster environment have been proposed, for example, ram-pressure stripping, starvation, harassment, and tidal interaction. I will introduce both observation and simulation works about the physical mechanisms. 
  
 
-Title: Properties of post-starburst galaxies and its correlation to star formation quenching 
+**Title: Properties of post-starburst galaxies and its correlation to star formation quenching **
 
-Presenter: Yang Li 
+**Presenter: Yang Li **
 
-Abstract:
-
-It is crucial to identify the different mechanisms that quench and morphologically transform galaxies, and study the population of objects in transition from one type to another. One candidate population of objects in transition is the post-starburst (PSB) galaxies, which are thought to have been caught in a rapid transition from star-forming to quiescent. PSBs have very low SFR but strong Balmer absorption lines, suggesting that these galaxies have only ceased forming stars in the past billion years, potentially after a large burst of star formation. While some observations show that large ISM masses are very common in the PSB galaxies. Majority of PSB systems are proved to have disturbed gas kinematics, indicating that environmental effects or galaxy interactions are important mechanisms causing galaxies to become PSBs. More interestingly, PSB could also represents a phase in an evolutionary cycle within the red sequence. In this report we will discuss the origin and observational performance of PSBs, in order to have a look at the galaxy quenching processes. 
+Abstract: It is crucial to identify the different mechanisms that quench and morphologically transform galaxies, and study the population of objects in transition from one type to another. One candidate population of objects in transition is the post-starburst (PSB) galaxies, which are thought to have been caught in a rapid transition from star-forming to quiescent. PSBs have very low SFR but strong Balmer absorption lines, suggesting that these galaxies have only ceased forming stars in the past billion years, potentially after a large burst of star formation. While some observations show that large ISM masses are very common in the PSB galaxies. Majority of PSB systems are proved to have disturbed gas kinematics, indicating that environmental effects or galaxy interactions are important mechanisms causing galaxies to become PSBs. More interestingly, PSB could also represents a phase in an evolutionary cycle within the red sequence. In this report we will discuss the origin and observational performance of PSBs, in order to have a look at the galaxy quenching processes. 
  
 
-Title: Understand quenching using the structural properties of galaxies 
-Presenter: Dewang Xu 
+**Title: Understand quenching using the structural properties of galaxies **
+
+**Presenter: Dewang Xu **
 
 Abstract: The galaxy quenching is still a puzzle of galaxy evolution. Many theories have been proposed to explain quenching (e.g., halo quenching and AGN quenching). They are successful surely, which are supported by many observations and simulations evidence. But neither can explain all observations. Quenching should depend on both stellar mass and size of the galaxies. A proper model should explain the correlations between structure and star formation activity in galaxies. I will briefly talk about the observations to be explained. Next, I will introduce the “binding-energy model” and compare it with other models. The basic idea of this model is that star-forming galaxies with larger radii (at a given stellar mass) have lower black hole masses due to lower central densities (Sigma 1). Based on this model, quenching begins when the total energy emitted from the black hole is about four times the gravitational binding energy of the gas in the galactic halo. The galaxies are fully quenched when the total energy emitted from the black hole is twenty times the binding energy of the gas in the galactic halo.
 
