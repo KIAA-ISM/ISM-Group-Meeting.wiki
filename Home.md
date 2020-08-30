@@ -30,6 +30,7 @@
 Abstract: The mass of galaxies is one of the most fundamental quantities, which plays a primary role in galaxy formation and evolution. It is relatively easy to measure the stellar mass and gas mass, but measuring the dynamical mass is much more complex because it is a combination of visible and invisible matters. For gas-rich systems, extended rotation curve (usually traced by H I 21 cm) and baryonic mass could be used to disentangle the dark matter distribution, then the mass at any radius could be measured. For gas-poor systems, the distribution and motion of satellite galaxies, stellar component, globular cluster or planetary nebulae could constrain the total dynamical mass. The dynamical mass measured at extended radius is tightly related to the stellar mass and rotation velocity. The measurements of dynamical mass will be introduced and related scaling relations are discussed. 
  
 **Title： Key scaling relations in star formation and quenching **
+
 **Presenter: Jing Dou **
 
 Abstract:
