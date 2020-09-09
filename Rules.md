@@ -16,4 +16,4 @@
 VOCABULARIES:
 
 **Astro wiki:**
-We has started an astro-wiki page (http://kavli.pku.edu.cn/astrowiki/ , PKU IP/VPN access only) from July 2019, in the form of normal wikipedia but only for astrophysics knowledge. Lulu Zhang and Dong Yang are the captains at the moment. We plan to grow the contents in the astro-wiki by putting summaries from the group meeting discussions. Currently only accessible from PKU internal net or externally via PKU VPN.
+We has started an astro-wiki page (http://kavli.pku.edu.cn/astrowiki/ ) from July 2019, in the form of normal wikipedia but only for astrophysics knowledge. Lulu Zhang is the captain at the moment. We plan to grow the contents in the astro-wiki by putting summaries from the group meeting discussions. Currently only accessible from PKU internal net or externally via PKU VPN.
