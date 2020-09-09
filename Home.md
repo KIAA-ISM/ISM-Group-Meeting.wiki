@@ -5,7 +5,7 @@
 > [Game Rules.](https://github.com/KIAA-ISM/ISM-Group-Meeting/wiki/Rules)
 
 > Archaeology: 
->  [Series 2 (2020 fall)](https://github.com/KIAA-ISM/ISM-Group-Meeting/wiki/history_series2_spring2020),
+>  [Series 2 (2020 spring)](https://github.com/KIAA-ISM/ISM-Group-Meeting/wiki/history_series2_spring2020),
 >  [Series 1 (2019 fall)](https://github.com/KIAA-ISM/ISM-Group-Meeting/wiki/history_series1_fall2019),
 >  [BS (before series)](https://github.com/KIAA-ISM/ISM-Group-Meeting/wiki/history_longlongpast)
 *** 
