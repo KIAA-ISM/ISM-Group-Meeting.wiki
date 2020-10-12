@@ -1,17 +1,22 @@
 * It happens every week from 1:30-3:00 pm Monday in the first meeting room of KIAA, or on webex.
 
-* It has one presentation each time, which lasts 30-50 min. 
+* It has two parts, 30+-10 min each, one for a topic review and the other for a project introduction.
 
-* It is organized in Series. Roughly one serie per semester, 5 topics per serie, and 4-7 presentations per topic. The topics are decided at least one month before the Serie starts. We tried two ways of deciding the topics so far: arranged by the SOC, and proposed by the ISM folks. 
+**Topic Review:**
 
-* Each topic is presented by a team with a captain selected by team members. The captain need send a program with title and abstract of each presentation 2 weeks in advance to the SOC. 
+> * It is organized in Series. Roughly one serie per semester, 5 topics per serie, and 4-7 presentations per topic. The topics are decided at least one month before the Serie starts. We tried two ways of deciding the topics so far: arranged by the SOC, and proposed by the ISM folks. 
 
-* The SOC consists of faculties at the moment: Luis, Ran, Yingjie, and Jing.
+> * Each topic is presented by a team with a captain selected by team members. The captain need send a program with title and abstract of each presentation 2 weeks in advance to the SOC. 
 
-* Each season, we vote to select the top 3 presentations [(see past glories)](https://github.com/KIAA-ISM/ISM-Group-Meeting/wiki/best_presentations_of_season). The corresponding presenters are invited to write reviews on the topic of the presentation. The reviews are put on astro-wiki. 
+> * The SOC consists of faculties at the moment: Luis, Ran, Yingjie, and Jing.
 
-* Each year, we vote for the top 3 reviews and award a prize.
+> * Each season, we vote to select the top 3 presentations [(see past glories)](https://github.com/KIAA-ISM/ISM-Group-Meeting/wiki/best_presentations_of_season). The corresponding presenters are invited to write reviews on the topic of the presentation. The reviews are put on astro-wiki. 
 
+> * Each year, we vote for the top 3 reviews and award a prize.
+
+**Project Introduction: **
+
+> The presenter can either use it as an opportunity to start a new project (开题报告), or give a comprehensive introduction of his/her on-going project. In either case, the content of the talk need to present a self-consistent and complete picture of the project, including the elements of "what, why, how". In other words, the presenter need to view it as a formal conference presentation, instead of the "casual talks" given in traditional group meetings which might be full of technical details that are uninteresting to most people. The goal is for you to practice telling an interesting and convincing story of one's project. (started from 19 Oct 2020)
 
 VOCABULARIES:
 
