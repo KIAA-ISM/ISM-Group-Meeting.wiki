@@ -11,13 +11,13 @@
 *** 
 ### ISM discussion Series 3:
 **Topic Program:**
-* 1) star formation and quenching and their conditions : Mingyang (star formation inside outflows); Yun Zheng; Jing Dou; Dewang Xu (galactic structures); Niankun Yu (dynamic mass), Yang Li (PSB)
+ 1) star formation and quenching and their conditions : Mingyang (star formation inside outflows); Yun Zheng; Jing Dou; Dewang Xu (galactic structures); Niankun Yu (dynamic mass), Yang Li (PSB)
 
-* 2) spatial distribution of star formation within galaxies: Shun Wang, Dong Yang, Bumhyun Lee, Chengpeng Zhang, Zezhong Liang
+ 2) spatial distribution of star formation within galaxies: Shun Wang, Dong Yang, Bumhyun Lee, Chengpeng Zhang, Zezhong Liang
 
-* 3) Metallicity gradients on galactic scales: Juan Molina Tobar, Hassen Yesuf
+ 3) Metallicity gradients on galactic scales: Juan Molina Tobar, Hassen Yesuf
 
-* 4) production and/or processing of particles within different environments : Lulu Zhang, Yuanqi Liu, Jianan Li (Physical conditions of the ISM), Ruancun Li
+ 4) production and/or processing of particles within different environments : Lulu Zhang, Yuanqi Liu, Jianan Li (Physical conditions of the ISM), Ruancun Li
 
 **Project Introduction Program:**
 
