@@ -1,5 +1,11 @@
 * It happens every week from 1:30-3:00 pm Monday in the first meeting room of KIAA, or on webex.
 
+> Webex link: https://pku.webex.com.cn/pku/j.php?MTID=m295e7805d2c1f2119bd398bf4d1e2822
+
+> id：606 821 799
+
+> password：hSaCQ236
+
 * It has two parts, 30+-10 min each, one for a topic review and the other for a project introduction.
 
 **Topic Review:**
