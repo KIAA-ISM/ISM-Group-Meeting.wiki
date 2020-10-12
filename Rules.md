@@ -16,6 +16,8 @@
 
 **Project Introduction:**
 
+> The students and postdocs sign at the beginning of each semester for a slot.
+
 > The presenter can either use it as an opportunity to start a new project (开题报告), or give a comprehensive introduction of his/her on-going project. In either case, the content of the talk need to present a self-consistent and complete picture of the project, including the elements of "what, why, how". In other words, the presenter need to view it as a formal conference presentation, instead of the "casual talks" given in traditional group meetings which might be full of technical details that are uninteresting to most people. The goal is for you to practice telling an interesting and convincing story of one's project. (started from 19 Oct 2020)
 
 VOCABULARIES:
