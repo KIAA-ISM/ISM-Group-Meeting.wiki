@@ -21,35 +21,21 @@
 
 **Project Introduction Program:**
 
-Niankun	19-Oct
-
-Juan Molina	
-
-Shun Wang	
-
-Dong Yang	
-
-Yuanqi	
-
-Min Du	
-
-Mingyang	
-
-Lulu	
-
-Zezhong	
-
-Ruancun	
-
-Hangyuan	
-
-DeWang	
-
-Chengpeng	
-
-Jianan	
-
-Yang Li	
+* Niankun	19-Oct
+* Juan Molina	
+* Shun Wang	
+* Dong Yang	
+* Yuanqi	
+* Min Du	
+* Mingyang	
+* Lulu	
+* Zezhong	
+* Ruancun	
+* Hangyuan	
+* DeWang	
+* Chengpeng	
+* Jianan	
+* Yang Li	
 
 
 *** 
