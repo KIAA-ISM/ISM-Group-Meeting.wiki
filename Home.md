@@ -41,7 +41,7 @@
 *** 
 ### Section 2: spatial distribution of star formation within galaxies 
 
-** Molecular gas distribution in different types of galaxies**
+**Molecular gas distribution in different types of galaxies**
 
 Speaker: Chengpeng Zhang 
 
