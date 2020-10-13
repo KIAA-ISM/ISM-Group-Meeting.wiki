@@ -40,17 +40,23 @@
 
 *** 
 ### Section 2: spatial distribution of star formation within galaxies 
+
 ** Molecular gas distribution in different types of galaxies**
 
 Speaker: Chengpeng Zhang 
+
 Abstract: As the fuel of star formation, the molecular gas distribution in galaxies directly determines the star formation rate distribution. Benefit to the large interferometry CO surveys in recent years, the study of the molecular gas distribution with high spatial resolution becomes possible for a statistical large sample. These studies can help us to better understand the physical processes that regulating star formation, e.g., quenching, bar, merger, AGN, environment, morphology, etc. I will give a brief review of the studies of molecular gas distribution in different types of galaxies and the inferred physical stories. I will especially focus on the recent results from new interferometry CO surveys, such as the EDGE-CALIFA survey, the ALMaQUIEST survey, and the PHANGS survey. 
+
 **Spatial distribution of star formation in perturbed galaxies**
 
 Speaker: Shun Wang 
+
 Abstract: Understanding how star formation distributes in galaxies is critical to complement our knowledge about galaxy evolution. With the help of large IFU surveys (e.g., MaNGA, CALIFA) and advanced zoom-in numerical simulations (e.g., FIRE-2), we are now studying galaxies in a spatially resolved way, and gaining more insights by taking a closer look at the galaxies in our Universe. I’ll briefly introduce several recent papers focusing on spatial (mostly radial) distributions of star formation in nearby galaxies, especially those that are experiencing external perturbations. We’ll see that besides internal structure and global properties of the galaxies themselves, perturbations from the environment also play a role in shaping the distribution of star formation under certain circumstances. 
+
 **The spatially resolved star formation law in local galaxies**
 
 Speaker: Bumhyun Lee 
+
 Abstract: Previous observational studies on galaxies have revealed that on kpc and global scales, there is a tight relation between the SFR surface density and the cold gas surface density, also known as the star formation law or the Kennicutt-Schmidt (KS) law. Recently, new observational facilities/instruments (e.g., ALMA, MUSE) allow us to study the great details of cold ISM and star-forming regions in local galaxies at sub-kpc scales and even 50-100 kpc scales (i.e., GMC scales). I will introduce recent studies on the star formation law at small scales (e.g., GMC scales). These studies probe whether the KS law is still valid on small scales and discuss what drives the difference in the star formation law between large scales and small scales. I will also briefly introduce a change of the KS law in different regions within a galaxy.
 
 
