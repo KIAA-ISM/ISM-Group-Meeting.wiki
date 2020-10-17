@@ -41,6 +41,8 @@
 *** 
 ### Section 2: spatial distribution of star formation within galaxies 
 
+** Molecular gas distribution in different types of galaxies**
+
 Speaker: Chengpeng Zhang 
 
 Abstract: As the fuel of star formation, the molecular gas distribution in galaxies directly determines the star formation rate distribution. Benefit to the large interferometry CO surveys in recent years, the study of the molecular gas distribution with high spatial resolution becomes possible for a statistical large sample. These studies can help us to better understand the physical processes that regulating star formation, e.g., quenching, bar, merger, AGN, environment, morphology, etc. I will give a brief review of the studies of molecular gas distribution in different types of galaxies and the inferred physical stories. I will especially focus on the recent results from new interferometry CO surveys, such as the EDGE-CALIFA survey, the ALMaQUIEST survey, and the PHANGS survey. 
