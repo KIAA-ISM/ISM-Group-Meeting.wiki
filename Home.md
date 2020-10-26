@@ -22,9 +22,9 @@
 **Project Introduction Program:**
 
 * Niankun	19-Oct
-* Juan Molina	
-* Shun Wang	
+* Juan Molina		
 * Dong Yang	
+* Shun Wang
 * Yuanqi	
 * Min Du	
 * Yang Li	
