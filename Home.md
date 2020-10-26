@@ -27,16 +27,15 @@
 * Dong Yang	
 * Yuanqi	
 * Min Du	
-* Mingyang	
+* Yang Li	
 * Lulu	
 * Zezhong	
 * Ruancun	
 * Hangyuan	
 * DeWang	
 * Chengpeng	
-* Jianan	
-* Yang Li	
-
+* Jianan
+* Mingyang	
 
 *** 
 ### Section 2: spatial distribution of star formation within galaxies 
