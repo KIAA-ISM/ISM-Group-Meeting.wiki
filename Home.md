@@ -25,10 +25,10 @@
 * Juan Molina		
 * Dong Yang	
 * Shun Wang
-* Yuanqi	
+* LuLu	
 * Min Du	
 * Yang Li	
-* Lulu	
+* Yuanqi
 * Zezhong	
 * Ruancun	
 * Hangyuan	
