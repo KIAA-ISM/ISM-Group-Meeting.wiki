@@ -38,7 +38,7 @@
 * Mingyang	
 
 *** 
-### Section 3: Metallicity gradients on galactic scales
+### Section 3: Metallicity gradients on galactic scales (4-18 Jan 2021)
 
 **Talk one: Measuring Metallicity Gradients using Integral-Field Spectrographs (Shravan Shetty)**
 
@@ -60,6 +60,7 @@ Using the EAGLE simulations, Collacchioni et al. 2020 study how the slope of the
 
 Likewise, Hemler et al. 2020 found similar results in Illustris TNG50. For example, the gradients in TNG are predominantly negative at all redshifts. TNG50 makes clear predictions about the redshift evolution of metallicity gradients--specifically, that these gradients evolve in lockstep with the galaxy size. At z=0 and z=0.5, TNG50 gradients are consistent with the gradients observed in galaxies at these redshifts, although the flat gradients observed in z >1 galaxies is not present in TNG50. If future observations validate these flat gradients, simulation models may need to implement more powerful radial gas mixing within the ISM, possibly via turbulence and/or stronger winds. Furthermore, TNG50 high-redshift gradients are significantly steeper than those of FIRE, especially for low-to-intermediate mass galaxies. The TNG50 stellar feedback is less bursty and disruptive than FIRE, suggesting that high-redshift Z gradients are sensitive to the timescales over which feedback acts. 
 
+*** 
 
 ### Section 2: spatial distribution of star formation within galaxies 
 
