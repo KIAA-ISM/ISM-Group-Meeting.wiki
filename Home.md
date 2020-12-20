@@ -38,6 +38,29 @@
 * Mingyang	
 
 *** 
+### Section 3: Metallicity gradients on galactic scales
+
+**Talk one: Measuring Metallicity Gradients using Integral-Field Spectrographs (Shravan Shetty)**
+
+While metallicity gradient measurements have long provided insights into the evolutionary processes of galaxies, the recent Integral-Field Spectrographic (IFS) surveys have revitalized the field due to the availability of multiple metallicity tracers for large sample sizes. This renewed interest however is now placing strong constrains on the current “inside-out” paradigm for disk growth which is unable to explain the steep gradients observed in galaxies in the local universe. This discrepancy, along with the rich dataset available, presents an unique opportunity to better understand the underlying evolutionary processes in galaxies and improve upon the current paradigm of galaxy evolution.
+
+As part of the ISM discussion Series 3 topic on Metallicity on Galactic Scales, I will be presenting the latest results on metallicity gradients from major IFS galaxy surveys. I will review the techniques used to measure the metallicity gradients within these surveys and their findings in the local universe. I will also explore how radial stellar migration might offer a solution to the discrepancy between observations and theory. 
+
+
+**Talk Two: Resolved abundances in high-redshift galaxies. (Juan Molina)**
+
+The distribution of metals within galaxies provides insights into several processes, such as star formation, gas accretion, mergers and feedback, that all play a key role in defining the evolution of galaxies. During the last decade, observations of spatially resolved metallicity distributions in galaxies have increased dramatically, and now high-redshift samples are large enough to shed light on the evolution of the internal metal enrichment (or dilution) processes across cosmic time. As a part of the ISM discussion Series 3 group, I will review the state-of-the-art knowledge about resolved abundances in high-redshift galaxies. A major difference from local Universe studies is the growing evidence for a population of systems with inverted (that is, positive) radial gradients.
+
+
+**Talk Three: TBA (Hassen Yesuf)**
+
+Galaxy hydrodynamic simulations are important tools to interpet observations of galaxy properties such as metallicity. Simulations can help understand how metallicity gradients arise and evolve in disc galaxies, since they can track chemical enrichment as galaxies are assembled in a cosmological context. I will discuss recent results from EAGLE and Illustris simulations on metallicity gradients and how they compare with observed results. For example, in EAGLE simulated disc galaxies at z=0, Tissera et al. 2019 found on average negative oxygen gradients, a consequence of the inside-out disc assembly, but no clear trend between oxygen gradient and galaxy stellar mass. However, the oxygen gradient shows a clear correlation with gas disc size such that the Z gradients are shallower for larger disc sizes. Galaxies that have quiet merger histories show a positive correlation between oxygen gradient and stellar mass, such that low mass galaxies tend to have steeper metallicity gradients. Conversely, galaxies that experienced mergers show a weak relation between oxygen gradient and stellar mass. The EAGLE discs galaxies show no clear dependence of the oxygen gradients on local environment.
+
+Using the EAGLE simulations, Collacchioni et al. 2020 study how the slope of the radial metallicity profile (RMP) of galaxies changes with the gas accretion rate and other galaxy properties. They focused only on central, star forming galaxies with recent gas accretion history that come from sources other than galaxy mergers, at redshifts z=0 and 1. They conclude that gas accretion plays an important role in shaping the inner slope of the RMP, and that other galaxy properties, such as SFR, stellar mass and gas fraction, have a secondary role/correlation with the process of altering the slope, and are most likely driven by how they correlate with the accretion rate. Although the accretion rate is the main property modulating the slope of the RMP, the authors predict that it causes other correlations that are more easily testable observationally: At fixed stellar mass, galaxies with more negative RMP slopes tend to have higher gas fractions and SFRs, while galaxies with lower gas fractions and SFRs tend to have flatter metallicity profiles within their effective radi.
+
+Likewise, Hemler et al. 2020 found similar results in Illustris TNG50. For example, the gradients in TNG are predominantly negative at all redshifts. TNG50 makes clear predictions about the redshift evolution of metallicity gradients--specifically, that these gradients evolve in lockstep with the galaxy size. At z=0 and z=0.5, TNG50 gradients are consistent with the gradients observed in galaxies at these redshifts, although the flat gradients observed in z >1 galaxies is not present in TNG50. If future observations validate these flat gradients, simulation models may need to implement more powerful radial gas mixing within the ISM, possibly via turbulence and/or stronger winds. Furthermore, TNG50 high-redshift gradients are significantly steeper than those of FIRE, especially for low-to-intermediate mass galaxies. The TNG50 stellar feedback is less bursty and disruptive than FIRE, suggesting that high-redshift Z gradients are sensitive to the timescales over which feedback acts. 
+
+
 ### Section 2: spatial distribution of star formation within galaxies 
 
 **Spatial distribution of star formation in perturbed galaxies** 
