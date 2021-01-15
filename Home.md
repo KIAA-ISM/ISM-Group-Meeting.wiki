@@ -38,6 +38,44 @@
 * Mingyang	
 
 *** 
+### Section IV. production and/or processing of particles within different environments ###
+
+Speaker 1: Lulu Zhang
+Title: Processing of Polycyclic Aromatic Hydrocarbons (PAHs) in Galactic Environments
+
+
+Knowledges for the  properties of ISM is pivotal to understand the evolution of our universe. ISM is comprised of anything between stars within galaxies. Among all the components of ISM, the interstellar gas is of greatest importance and it can be in one of the five thermal phases as molecular clouds, cold neutral medium (CNM), warm neutral medium (WNM), warm ionized medium (WIM), and hot ionized medium (HIM). In particular, the molecular gas has been widely studied as it involves the star formation and many other crucial evolutionary processes of galaxies. Polycyclic aromatic hydrocarbons (PAHs) are the most abundant interstellar molecules after H_2 and CO. PAHs radiate through IR fluorescence following vibrational excitation by absorbing a single ultraviolet (UV) photon. Therefore, the intensity of PAH emission is an indirect measurement of the UV radiation field strength and hence recent star formation. In addition, the PAHs are also proposed to be coupling with H_2, which could result from the fact that both PAHs and H_2 are excited by UV photons and from the fact that the illuminated PAHs are able to produce H_2 through photodissociation of or surface reactions on PAHs. In my talk for the last series of our ISM group meeting, I have introduced the excitation mechanisms of H_2 and PAH, also the application of PAH emission as SFR. In this series, our subgroup will focus on “Production and/or processing of particles within different environments", and for my part, I will give an introduction of the processing of PAHs in galactic environments. Specifically, I will talk about 1) the photoionization of PAH molecules and the role it plays in the heating of interstellar gas; 2) the photodissociation of PAH molecules and corresponding formation of hydrogen and hydrocarbons; and 3) the processing of PAH molecules in interstellar shocks and hot gas, as well as the sputtering/shattering/coagulation of PAHs in a comprehensive modeling of aromatic dust species.
+
+
+
+Speaker 2: Yuanqi Liu
+
+Title: Number Density Environments of High Redshift Quasars
+
+Studies on quasar environments are vital to explore the possible co-evolution of quasars and surrounded galaxies. At high redshift, quasars are in some cases associated with richer environments, as well as in some cases of modest galaxy environments. I will start this talk with the statistics in terms of the occurrence of overdensity targeting high redshift quasars. In addition, the number density around quasars with different parameters (e.g. UV luminosity) are characterized. The results may indicate whether quasar activity is triggered by major merger or secular processes, and how it influences star formation in its close vicinity.
+
+
+
+
+Speaker 3: Jianan Li
+
+Title: The ISM Properties in Distant Quasars and Their Close Companions
+
+
+Recent ALMA observations of the ISM in distant quasar host galaxies discover a significant number of companion galaxies that are separated from the quasar by within ~ 100kpc. Interestingly, the companion detection rate is increasing dramatically with the observation sensitivity, which is improving our view of the high-z quasars. The detections of the quasar+companion system serve as a new probe in understanding the impact of the quasar activity on the ISM properties, i.e., how is the powerful quasar influencing the kinematics or physical properties of the ISM through studying the ISM in the quasar and its close companion at the same time. In this project, I will introduce recent detections of the ISM in high-z quasar+companion systems, and summarize the results in comparison between the ISM properties in the quasars and their companions. Possibly look for the evidence of impacts of the quasar on the ISM and the prospective of future studies.
+
+
+
+Speaker 4: Ruancun Li
+
+Title: Hot Gas Production and Acceleration near Supermassive Black Hole
+
+The existence of hot gas near supermassive black hole (SMBH) has been studied both observationally (the so-called X-ray corona) and theoretically (through numerically Magnetohydrodynamics simulations). The hot gas then can also be accelerated through Blandford Znajek (BZ) mechanism, producing relativistic jet that emits synchrotron emission in radio bands. The physical state of the two form of hot gas is tightly correlated with the accretion state of SMBH, and can further indicate the strength of AGN feedback. This talk with summarize the observational properties of hot gas in the form of corona and jet, and clues to the physical production and acceleration mechanism.
+
+
+
+
+
 ### Section 3: Metallicity gradients on galactic scales (4-18 Jan 2021)
 
 **Talk one: Measuring Metallicity Gradients using Integral-Field Spectrographs (Shravan Shetty)**
